@@ -1,0 +1,1153 @@
+Order ID;Order Date;Product ID;Product Category;Buyer Gender;Buyer Age;Order Location;International Shipping;Sales Price;Shipping Charges;Sales per Unit;Quantity;Total Sales;Rating
+196659;11.05.23;BF1546;Clothing;Female;34;Montreal;Yes;118;25;143;1;143;5
+170025;12.03.23;BF1550;Clothing;Male;34;Paris;Yes;97;50;147;1;147;5
+165261;12.13.23;BF1548;Clothing;Male;32;Las Vegas;No;65;0;65;1;65;5
+131552;11.30.23;BF1548;Clothing;Male;26;Portland;No;65;0;65;1;65;4
+191045;11.29.23;BF1550;Clothing;Male;20;Dublin;Yes;97;40;137;1;137;4
+121078;12.13.23;BF1545;Other;Female;22;Austin;No;10;0;10;4;40;5
+184218;12.19.23;BF1545;Other;Female;25;San Antonio;No;10;0;10;2;20;3
+155829;11.13.23;BF1549;Clothing;Male;26;New Jersey;No;130;0;130;2;260;1
+167695;12.11.23;BF1552;Ornaments;Female;26;Paris;Yes;45;50;95;2;190;1
+169590;12.02.23;BF1546;Clothing;Female;35;Cleveland;No;118;0;118;4;472;4
+172697;11.16.23;BF1551;Ornaments;Male;34;Las Vegas;No;15;0;15;1;15;3
+152864;11.12.23;BF1551;Ornaments;Male;32;Portland;No;15;0;15;1;15;4
+186716;12.11.23;BF1551;Ornaments;Female;19;New York;No;15;0;15;4;60;4
+191495;12.14.23;BF1546;Clothing;Female;21;Glasgow;Yes;118;40;158;3;474;3
+151140;12.10.23;BF1551;Ornaments;Male;29;Detroit;No;15;0;15;2;30;3
+187087;11.21.23;BF1551;Ornaments;Male;35;Detroit;No;15;0;15;1;15;4
+192958;11.20.23;BF1551;Ornaments;Male;34;Las Vegas;No;15;0;15;2;30;4
+137542;12.22.23;BF1555;Other;Female;25;Austin;No;23;0;23;1;23;4
+194909;11.13.23;BF1552;Ornaments;Female;25;San Antonio;No;45;0;45;2;90;1
+138353;11.24.23;BF1546;Clothing;Female;21;Detroit;No;118;0;118;1;118;1
+175759;11.24.23;BF1545;Other;Male;28;Las Vegas;No;10;0;10;3;30;5
+153093;11.14.23;BF1544;Other;Male;19;London;Yes;9;40;49;2;98;5
+165081;11.13.23;BF1550;Clothing;Female;26;Glasgow;Yes;97;40;137;2;274;3
+124056;11.18.23;BF1547;Ornaments;Female;18;Sacramento;No;32;0;32;1;32;5
+140731;12.12.23;BF1550;Clothing;Female;30;Toronto;Yes;97;25;122;1;122;3
+166773;11.12.23;BF1554;Ornaments;Female;24;Austin;No;20;0;20;2;40;2
+186643;12.20.23;BF1548;Clothing;Male;24;Sacramento;No;65;0;65;1;65;5
+166666;11.10.23;BF1545;Other;Female;35;Dublin;Yes;10;40;50;1;50;3
+182416;12.18.23;BF1555;Other;Female;32;New Delhi;Yes;23;70;93;2;186;4
+140154;11.19.23;BF1544;Other;Male;18;London;Yes;9;40;49;1;49;5
+123244;11.30.23;BF1551;Ornaments;Male;34;Pittsburgh;No;15;0;15;3;45;3
+167366;12.26.23;BF1550;Clothing;Female;25;San Antonio;No;97;0;97;4;388;5
+183737;12.19.23;BF1551;Ornaments;Male;34;Austin;No;15;0;15;4;60;3
+180784;11.22.23;BF1552;Ornaments;Male;28;Manchester;Yes;45;40;85;1;85;5
+156566;11.20.23;BF1550;Clothing;Male;21;Miami;No;97;0;97;1;97;3
+124563;12.29.23;BF1548;Clothing;Male;27;Paris;Yes;65;50;115;1;115;4
+160595;12.06.23;BF1543;Clothing;Male;25;Portland;No;100;0;100;1;100;3
+155137;12.06.23;BF1544;Other;Female;22;Paris;Yes;9;50;59;2;118;2
+127588;11.29.23;BF1551;Ornaments;Female;28;San Antonio;No;15;0;15;1;15;5
+189623;12.18.23;BF1545;Other;Female;25;Pittsburgh;No;10;0;10;3;30;3
+180238;12.17.23;BF1550;Clothing;Male;34;Las Vegas;No;97;0;97;1;97;5
+148784;11.05.23;BF1554;Ornaments;Male;21;New Jersey;No;20;0;20;4;80;5
+175187;12.21.23;BF1548;Clothing;Female;22;Austin;No;65;0;65;2;130;5
+169574;12.06.23;BF1554;Ornaments;Female;25;San Antonio;No;20;0;20;1;20;4
+127778;12.07.23;BF1548;Clothing;Male;19;Dublin;Yes;65;40;105;1;105;4
+162134;12.09.23;BF1551;Ornaments;Female;28;Pittsburgh;No;15;0;15;2;30;3
+142333;12.08.23;BF1543;Clothing;Male;25;Cleveland;No;100;0;100;1;100;1
+145167;11.07.23;BF1544;Other;Female;33;London;Yes;9;40;49;3;147;4
+157577;11.06.23;BF1548;Clothing;Male;22;Portland;No;65;0;65;1;65;1
+120568;12.20.23;BF1548;Clothing;Male;33;Las Vegas;No;65;0;65;1;65;4
+140569;11.10.23;BF1551;Ornaments;Male;24;San Antonio;No;15;0;15;1;15;5
+174578;12.06.23;BF1548;Clothing;Male;20;San Antonio;No;65;0;65;2;130;2
+175671;12.30.23;BF1543;Clothing;Male;35;New Jersey;No;100;0;100;1;100;5
+141396;11.10.23;BF1547;Ornaments;Male;29;Cleveland;No;32;0;32;3;96;4
+154809;12.06.23;BF1543;Clothing;Female;32;New York;No;100;0;100;2;200;2
+130115;12.02.23;BF1548;Clothing;Female;32;New Jersey;No;65;0;65;2;130;2
+190595;11.13.23;BF1548;Clothing;Male;24;Mumbai;Yes;65;70;135;5;675;3
+175772;11.19.23;BF1554;Ornaments;Male;31;Cleveland;No;20;0;20;3;60;5
+121315;11.17.23;BF1548;Clothing;Female;34;Cleveland;No;65;0;65;2;130;4
+156882;11.27.23;BF1548;Clothing;Male;28;Las Vegas;No;65;0;65;1;65;4
+120323;11.10.23;BF1544;Other;Female;32;Sacramento;No;9;0;9;2;18;4
+182391;11.26.23;BF1552;Ornaments;Female;35;Montreal;Yes;45;25;70;1;70;1
+131062;12.19.23;BF1547;Ornaments;Male;18;San Antonio;No;32;0;32;3;96;5
+186359;12.19.23;BF1553;Ornaments;Male;30;Manchester;Yes;50;40;90;1;90;3
+140830;12.12.23;BF1545;Other;Male;24;Portland;No;10;0;10;1;10;1
+157609;12.24.23;BF1548;Clothing;Female;23;San Francisco;No;65;0;65;4;260;5
+189388;11.16.23;BF1552;Ornaments;Male;28;Dublin;Yes;45;40;85;2;170;1
+160863;12.06.23;BF1544;Other;Male;18;Toronto;Yes;9;25;34;1;34;4
+139978;12.11.23;BF1543;Clothing;Male;29;Memphis;No;100;0;100;1;100;5
+199570;11.26.23;BF1548;Clothing;Female;32;Las Vegas;No;65;0;65;1;65;1
+165455;12.03.23;BF1554;Ornaments;Male;34;Mumbai;Yes;20;70;90;1;90;2
+147900;12.22.23;BF1543;Clothing;Male;33;Portland;No;100;0;100;1;100;1
+152583;12.28.23;BF1551;Ornaments;Male;24;New York;No;15;0;15;1;15;3
+139934;12.08.23;BF1543;Clothing;Male;26;Austin;No;100;0;100;5;500;5
+189813;12.15.23;BF1547;Ornaments;Female;23;New York;No;32;0;32;2;64;5
+188688;12.25.23;BF1551;Ornaments;Male;25;San Antonio;No;15;0;15;1;15;1
+155040;12.21.23;BF1554;Ornaments;Male;22;Pittsburgh;No;20;0;20;1;20;5
+131615;11.06.23;BF1548;Clothing;Male;34;Las Vegas;No;65;0;65;1;65;4
+183383;11.10.23;BF1549;Clothing;Male;33;Toronto;Yes;130;25;155;3;465;3
+125499;11.24.23;BF1554;Ornaments;Female;27;London;Yes;20;40;60;1;60;1
+137588;11.17.23;BF1546;Clothing;Female;31;Memphis;No;118;0;118;1;118;1
+194739;11.28.23;BF1548;Clothing;Male;26;Sydney;Yes;65;100;165;3;495;5
+161761;12.23.23;BF1544;Other;Female;33;New York;No;9;0;9;1;9;4
+150249;11.10.23;BF1543;Clothing;Male;25;Sacramento;No;100;0;100;1;100;4
+130845;12.05.23;BF1551;Ornaments;Male;34;Pittsburgh;No;15;0;15;2;30;3
+124604;11.09.23;BF1543;Clothing;Male;30;San Antonio;No;100;0;100;1;100;2
+177336;12.28.23;BF1554;Ornaments;Male;28;New York;No;20;0;20;1;20;3
+133482;11.09.23;BF1548;Clothing;Male;31;Austin;No;65;0;65;3;195;4
+196111;12.01.23;BF1548;Clothing;Male;20;Miami;No;65;0;65;1;65;4
+174137;11.11.23;BF1544;Other;Male;32;New Jersey;No;9;0;9;3;27;5
+180678;12.26.23;BF1544;Other;Male;27;Detroit;No;9;0;9;1;9;5
+181709;12.24.23;BF1548;Clothing;Male;19;Detroit;No;65;0;65;1;65;4
+182960;11.14.23;BF1544;Other;Female;21;Liverpool;Yes;9;40;49;2;98;1
+152471;11.25.23;BF1545;Other;Male;23;Cardiff;Yes;10;40;50;3;150;3
+159887;11.18.23;BF1543;Clothing;Male;31;Austin;No;100;0;100;3;300;4
+169074;12.12.23;BF1553;Ornaments;Male;23;Miami;No;50;0;50;2;100;3
+145466;11.27.23;BF1548;Clothing;Male;29;Mumbai;Yes;65;70;135;5;675;4
+183717;11.08.23;BF1548;Clothing;Male;22;San Antonio;No;65;0;65;1;65;5
+144796;11.30.23;BF1547;Ornaments;Female;33;Miami;No;32;0;32;1;32;5
+197935;12.25.23;BF1554;Ornaments;Male;19;Miami;No;20;0;20;1;20;5
+199379;11.27.23;BF1544;Other;Female;28;London;Yes;9;40;49;1;49;5
+187869;11.20.23;BF1549;Clothing;Male;21;Pittsburgh;No;130;0;130;1;130;5
+167422;12.26.23;BF1550;Clothing;Male;28;Austin;No;97;0;97;2;194;4
+151245;11.10.23;BF1548;Clothing;Male;28;Miami;No;65;0;65;3;195;5
+132403;12.29.23;BF1547;Ornaments;Male;24;Liverpool;Yes;32;40;72;3;216;5
+156614;12.15.23;BF1549;Clothing;Male;32;Memphis;No;130;0;130;2;260;5
+166783;11.14.23;BF1547;Ornaments;Female;34;Montreal;Yes;32;25;57;4;228;1
+159891;12.24.23;BF1543;Clothing;Male;22;New Delhi;Yes;100;70;170;1;170;3
+137789;11.15.23;BF1545;Other;Female;29;Memphis;No;10;0;10;1;10;5
+126806;11.17.23;BF1550;Clothing;Female;19;Portland;No;97;0;97;1;97;4
+142063;12.25.23;BF1551;Ornaments;Male;19;Glasgow;Yes;15;40;55;1;55;4
+128254;12.17.23;BF1554;Ornaments;Male;27;Detroit;No;20;0;20;4;80;3
+147734;12.19.23;BF1545;Other;Male;30;Toronto;Yes;10;25;35;1;35;2
+186134;12.02.23;BF1548;Clothing;Female;29;Liverpool;Yes;65;40;105;1;105;2
+180705;12.11.23;BF1543;Clothing;Male;32;Sacramento;No;100;0;100;1;100;3
+193053;11.19.23;BF1543;Clothing;Male;30;Manchester;Yes;100;40;140;3;420;1
+161288;12.06.23;BF1545;Other;Male;32;New Jersey;No;10;0;10;1;10;3
+134156;11.10.23;BF1545;Other;Male;24;New York;No;10;0;10;3;30;5
+154583;11.16.23;BF1548;Clothing;Female;24;Miami;No;65;0;65;1;65;3
+132541;12.12.23;BF1544;Other;Male;25;San Antonio;No;9;0;9;3;27;4
+196477;12.11.23;BF1551;Ornaments;Male;26;Manchester;Yes;15;40;55;1;55;1
+131173;12.07.23;BF1548;Clothing;Male;23;Sacramento;No;65;0;65;1;65;4
+135821;11.28.23;BF1548;Clothing;Male;32;Portland;No;65;0;65;1;65;1
+143603;12.10.23;BF1549;Clothing;Male;22;Miami;No;130;0;130;4;520;2
+171503;11.26.23;BF1546;Clothing;Male;26;Cardiff;Yes;118;40;158;1;158;4
+136472;11.21.23;BF1548;Clothing;Female;23;Pittsburgh;No;65;0;65;1;65;4
+195462;11.27.23;BF1548;Clothing;Male;19;Dublin;Yes;65;40;105;3;315;3
+191536;11.16.23;BF1554;Ornaments;Female;35;Miami;No;20;0;20;1;20;1
+127857;12.08.23;BF1544;Other;Female;29;Detroit;No;9;0;9;1;9;5
+144392;12.26.23;BF1544;Other;Male;35;Austin;No;9;0;9;1;9;4
+132993;12.31.23;BF1554;Ornaments;Female;18;Detroit;No;20;0;20;1;20;5
+183321;11.27.23;BF1544;Other;Female;23;Liverpool;Yes;9;40;49;2;98;1
+180915;12.08.23;BF1550;Clothing;Female;31;Detroit;No;97;0;97;1;97;3
+198965;12.23.23;BF1545;Other;Male;28;Las Vegas;No;10;0;10;4;40;4
+172273;12.05.23;BF1548;Clothing;Male;19;Las Vegas;No;65;0;65;1;65;3
+128644;11.27.23;BF1546;Clothing;Female;33;Toronto;Yes;118;25;143;1;143;1
+164875;11.25.23;BF1548;Clothing;Female;26;San Francisco;No;65;0;65;2;130;3
+137125;11.25.23;BF1550;Clothing;Female;20;Detroit;No;97;0;97;2;194;4
+197581;12.16.23;BF1543;Clothing;Female;34;Cleveland;No;100;0;100;1;100;2
+188150;12.21.23;BF1553;Ornaments;Male;18;New York;No;50;0;50;2;100;5
+168837;11.10.23;BF1551;Ornaments;Male;26;Memphis;No;15;0;15;2;30;4
+124266;11.14.23;BF1553;Ornaments;Female;32;San Francisco;No;50;0;50;1;50;2
+176656;11.30.23;BF1548;Clothing;Female;30;Detroit;No;65;0;65;3;195;5
+150855;12.02.23;BF1543;Clothing;Male;33;New Jersey;No;100;0;100;1;100;4
+120932;12.02.23;BF1545;Other;Male;35;Portland;No;10;0;10;1;10;3
+161132;12.20.23;BF1550;Clothing;Male;23;Las Vegas;No;97;0;97;1;97;3
+154604;12.08.23;BF1548;Clothing;Male;34;San Francisco;No;65;0;65;5;325;1
+189205;11.25.23;BF1547;Ornaments;Male;26;Dublin;Yes;32;40;72;1;72;1
+139581;12.03.23;BF1555;Other;Male;23;Liverpool;Yes;23;40;63;2;126;5
+175061;11.18.23;BF1548;Clothing;Male;29;San Francisco;No;65;0;65;1;65;4
+194075;12.27.23;BF1553;Ornaments;Female;27;New York;No;50;0;50;2;100;2
+125808;12.10.23;BF1548;Clothing;Male;26;Cleveland;No;65;0;65;1;65;5
+160867;12.14.23;BF1543;Clothing;Female;20;Sydney;Yes;100;100;200;1;200;5
+174359;12.26.23;BF1550;Clothing;Female;22;Miami;No;97;0;97;3;291;1
+152856;11.30.23;BF1553;Ornaments;Male;22;Miami;No;50;0;50;1;50;2
+134712;12.03.23;BF1551;Ornaments;Female;19;Memphis;No;15;0;15;3;45;1
+190962;12.19.23;BF1551;Ornaments;Male;22;Cleveland;No;15;0;15;2;30;4
+198574;12.14.23;BF1544;Other;Male;28;Miami;No;9;0;9;1;9;5
+196566;11.24.23;BF1554;Ornaments;Female;35;Sydney;Yes;20;100;120;3;360;3
+187806;11.18.23;BF1546;Clothing;Male;30;Memphis;No;118;0;118;1;118;5
+131385;12.29.23;BF1544;Other;Male;25;Glasgow;Yes;9;40;49;1;49;4
+126757;12.13.23;BF1545;Other;Female;28;Montreal;Yes;10;25;35;3;105;2
+134255;11.09.23;BF1548;Clothing;Male;27;Detroit;No;65;0;65;2;130;3
+189766;11.10.23;BF1543;Clothing;Male;25;New Jersey;No;100;0;100;1;100;5
+189901;12.06.23;BF1550;Clothing;Female;28;Las Vegas;No;97;0;97;2;194;5
+193467;12.14.23;BF1544;Other;Female;28;Pittsburgh;No;9;0;9;2;18;1
+130613;11.11.23;BF1549;Clothing;Female;19;New York;No;130;0;130;1;130;4
+133621;12.29.23;BF1550;Clothing;Male;25;Portland;No;97;0;97;1;97;1
+122715;12.11.23;BF1548;Clothing;Male;34;Pittsburgh;No;65;0;65;3;195;5
+136373;12.13.23;BF1548;Clothing;Male;28;Cleveland;No;65;0;65;1;65;4
+153920;11.14.23;BF1549;Clothing;Male;25;Paris;Yes;130;50;180;1;180;2
+142254;12.28.23;BF1543;Clothing;Male;18;New York;No;100;0;100;3;300;4
+146478;12.12.23;BF1548;Clothing;Male;33;Las Vegas;No;65;0;65;4;260;5
+129948;11.29.23;BF1545;Other;Male;27;Portland;No;10;0;10;3;30;4
+198417;11.12.23;BF1555;Other;Male;28;New Jersey;No;23;0;23;1;23;5
+141231;12.18.23;BF1544;Other;Male;31;Pittsburgh;No;9;0;9;1;9;3
+123989;11.21.23;BF1543;Clothing;Male;32;Glasgow;Yes;100;40;140;4;560;5
+125590;12.17.23;BF1550;Clothing;Male;26;Austin;No;97;0;97;1;97;1
+168686;12.13.23;BF1555;Other;Male;20;Portland;No;23;0;23;2;46;4
+163954;12.21.23;BF1554;Ornaments;Female;21;San Francisco;No;20;0;20;1;20;5
+189728;11.17.23;BF1548;Clothing;Male;32;New York;No;65;0;65;2;130;1
+125781;12.13.23;BF1552;Ornaments;Female;27;Paris;Yes;45;50;95;2;190;4
+175877;12.19.23;BF1543;Clothing;Female;34;Las Vegas;No;100;0;100;5;500;4
+146617;11.14.23;BF1554;Ornaments;Female;19;Toronto;Yes;20;25;45;1;45;1
+124565;12.10.23;BF1552;Ornaments;Female;33;Detroit;No;45;0;45;1;45;4
+121988;12.04.23;BF1550;Clothing;Male;25;San Antonio;No;97;0;97;2;194;4
+191974;12.19.23;BF1549;Clothing;Male;18;Glasgow;Yes;130;40;170;1;170;2
+123308;12.02.23;BF1550;Clothing;Male;26;Memphis;No;97;0;97;1;97;4
+187783;11.24.23;BF1549;Clothing;Female;23;Detroit;No;130;0;130;1;130;1
+167207;11.26.23;BF1550;Clothing;Male;30;Manchester;Yes;97;40;137;2;274;5
+153528;11.22.23;BF1543;Clothing;Male;25;Miami;No;100;0;100;1;100;5
+189858;12.18.23;BF1548;Clothing;Male;29;Pittsburgh;No;65;0;65;1;65;1
+186771;12.07.23;BF1548;Clothing;Male;35;Mumbai;Yes;65;70;135;1;135;5
+174922;12.31.23;BF1544;Other;Male;25;Memphis;No;9;0;9;1;9;4
+141076;11.07.23;BF1543;Clothing;Female;22;San Antonio;No;100;0;100;1;100;2
+165104;11.16.23;BF1548;Clothing;Male;20;New York;No;65;0;65;1;65;4
+146065;11.29.23;BF1551;Ornaments;Male;33;London;Yes;15;40;55;2;110;4
+194033;12.20.23;BF1554;Ornaments;Female;33;London;Yes;20;40;60;1;60;5
+152479;11.13.23;BF1545;Other;Male;18;London;Yes;10;40;50;1;50;4
+188147;12.26.23;BF1552;Ornaments;Male;20;New York;No;45;0;45;1;45;3
+180773;12.24.23;BF1554;Ornaments;Male;29;New York;No;20;0;20;2;40;5
+161058;12.26.23;BF1544;Other;Female;20;Liverpool;Yes;9;40;49;2;98;4
+147492;12.07.23;BF1552;Ornaments;Male;29;New York;No;45;0;45;2;90;4
+184880;12.06.23;BF1543;Clothing;Female;30;Paris;Yes;100;50;150;1;150;5
+180955;11.27.23;BF1548;Clothing;Female;21;New Delhi;Yes;65;70;135;1;135;3
+196929;11.18.23;BF1548;Clothing;Male;30;Detroit;No;65;0;65;1;65;4
+145198;12.13.23;BF1554;Ornaments;Female;35;New York;No;20;0;20;1;20;3
+158759;12.07.23;BF1548;Clothing;Female;29;San Francisco;No;65;0;65;2;130;4
+153092;11.07.23;BF1545;Other;Male;24;Dublin;Yes;10;40;50;4;200;1
+133436;12.25.23;BF1543;Clothing;Male;35;Cardiff;Yes;100;40;140;1;140;4
+134630;11.10.23;BF1545;Other;Female;35;New Jersey;No;10;0;10;1;10;5
+136677;11.12.23;BF1551;Ornaments;Male;31;Detroit;No;15;0;15;1;15;4
+198619;11.28.23;BF1550;Clothing;Male;21;Las Vegas;No;97;0;97;2;194;5
+181192;12.27.23;BF1548;Clothing;Male;23;Cardiff;Yes;65;40;105;1;105;3
+124705;11.05.23;BF1555;Other;Female;35;New York;No;23;0;23;1;23;3
+122012;11.17.23;BF1548;Clothing;Female;22;Las Vegas;No;65;0;65;3;195;5
+143231;11.28.23;BF1548;Clothing;Female;25;Portland;No;65;0;65;1;65;5
+121001;12.25.23;BF1545;Other;Female;19;San Francisco;No;10;0;10;4;40;4
+158241;12.28.23;BF1543;Clothing;Male;25;Dublin;Yes;100;40;140;1;140;1
+195750;12.26.23;BF1546;Clothing;Male;22;Mumbai;Yes;118;70;188;1;188;1
+168947;11.06.23;BF1551;Ornaments;Male;23;Paris;Yes;15;50;65;1;65;4
+151691;11.17.23;BF1543;Clothing;Male;32;Portland;No;100;0;100;1;100;3
+144564;12.04.23;BF1555;Other;Male;33;Sacramento;No;23;0;23;1;23;3
+171940;11.09.23;BF1543;Clothing;Male;28;Manchester;Yes;100;40;140;3;420;4
+145559;11.07.23;BF1548;Clothing;Male;26;Montreal;Yes;65;25;90;2;180;4
+196844;12.06.23;BF1548;Clothing;Male;26;Manchester;Yes;65;40;105;1;105;2
+126135;11.21.23;BF1548;Clothing;Male;31;Austin;No;65;0;65;4;260;4
+141241;12.16.23;BF1544;Other;Female;19;Manchester;Yes;9;40;49;1;49;3
+192514;12.22.23;BF1544;Other;Female;19;Cleveland;No;9;0;9;2;18;4
+135944;11.19.23;BF1550;Clothing;Male;30;Memphis;No;97;0;97;4;388;1
+155732;11.14.23;BF1548;Clothing;Male;33;Toronto;Yes;65;25;90;4;360;2
+140596;12.02.23;BF1547;Ornaments;Male;28;New Jersey;No;32;0;32;1;32;3
+168773;12.28.23;BF1543;Clothing;Female;20;Sydney;Yes;100;100;200;2;400;4
+123023;12.30.23;BF1548;Clothing;Male;30;Cardiff;Yes;65;40;105;1;105;5
+171723;11.07.23;BF1551;Ornaments;Female;31;Mumbai;Yes;15;70;85;1;85;5
+166004;12.14.23;BF1545;Other;Male;20;New York;No;10;0;10;5;50;5
+167199;11.08.23;BF1551;Ornaments;Male;31;Glasgow;Yes;15;40;55;2;110;4
+141632;12.02.23;BF1548;Clothing;Male;20;Las Vegas;No;65;0;65;1;65;5
+123991;12.31.23;BF1551;Ornaments;Male;24;Las Vegas;No;15;0;15;1;15;4
+131742;12.08.23;BF1549;Clothing;Male;31;Cardiff;Yes;130;40;170;1;170;1
+142252;12.21.23;BF1543;Clothing;Female;29;Las Vegas;No;100;0;100;4;400;5
+185051;11.09.23;BF1550;Clothing;Male;34;Detroit;No;97;0;97;1;97;3
+150607;11.21.23;BF1549;Clothing;Male;23;Cleveland;No;130;0;130;5;650;4
+139311;11.22.23;BF1548;Clothing;Male;20;San Francisco;No;65;0;65;3;195;4
+126895;11.27.23;BF1544;Other;Male;27;Dublin;Yes;9;40;49;1;49;4
+133575;11.22.23;BF1546;Clothing;Male;34;New Jersey;No;118;0;118;1;118;5
+154163;12.17.23;BF1551;Ornaments;Male;23;San Francisco;No;15;0;15;1;15;2
+192272;11.25.23;BF1551;Ornaments;Female;28;Memphis;No;15;0;15;3;45;4
+150373;12.23.23;BF1545;Other;Male;30;Cleveland;No;10;0;10;1;10;5
+195968;12.14.23;BF1544;Other;Male;24;Las Vegas;No;9;0;9;2;18;4
+157348;12.11.23;BF1554;Ornaments;Male;30;Miami;No;20;0;20;1;20;1
+191314;12.20.23;BF1548;Clothing;Male;22;Cardiff;Yes;65;40;105;2;210;4
+144218;12.17.23;BF1544;Other;Male;34;San Antonio;No;9;0;9;3;27;5
+189089;11.08.23;BF1551;Ornaments;Male;21;Cleveland;No;15;0;15;1;15;4
+128100;12.07.23;BF1544;Other;Male;25;Miami;No;9;0;9;1;9;2
+146237;11.24.23;BF1548;Clothing;Male;35;Toronto;Yes;65;25;90;1;90;5
+134805;11.18.23;BF1543;Clothing;Male;22;Montreal;Yes;100;25;125;1;125;3
+170641;12.06.23;BF1555;Other;Male;32;New York;No;23;0;23;1;23;5
+199946;11.27.23;BF1549;Clothing;Male;35;New York;No;130;0;130;3;390;5
+166222;12.31.23;BF1543;Clothing;Male;26;Memphis;No;100;0;100;1;100;1
+168689;11.24.23;BF1544;Other;Male;28;London;Yes;9;40;49;1;49;1
+193095;12.25.23;BF1551;Ornaments;Male;26;Las Vegas;No;15;0;15;2;30;4
+157259;11.28.23;BF1548;Clothing;Male;28;New York;No;65;0;65;1;65;3
+160548;12.12.23;BF1547;Ornaments;Female;32;Cleveland;No;32;0;32;2;64;5
+174540;12.16.23;BF1547;Ornaments;Male;19;New York;No;32;0;32;1;32;1
+154708;12.01.23;BF1552;Ornaments;Male;22;Memphis;No;45;0;45;1;45;5
+136689;11.23.23;BF1551;Ornaments;Female;18;Portland;No;15;0;15;1;15;1
+125496;12.14.23;BF1548;Clothing;Male;31;Manchester;Yes;65;40;105;2;210;5
+154440;11.25.23;BF1551;Ornaments;Female;20;Pittsburgh;No;15;0;15;1;15;3
+189300;11.27.23;BF1554;Ornaments;Male;19;Montreal;Yes;20;25;45;4;180;4
+152313;12.30.23;BF1550;Clothing;Male;27;Pittsburgh;No;97;0;97;1;97;5
+154665;12.14.23;BF1547;Ornaments;Female;21;Pittsburgh;No;32;0;32;2;64;3
+179352;11.11.23;BF1543;Clothing;Female;31;Sydney;Yes;100;100;200;1;200;4
+131509;12.19.23;BF1548;Clothing;Male;21;Sacramento;No;65;0;65;1;65;3
+185725;11.24.23;BF1553;Ornaments;Male;34;Detroit;No;50;0;50;5;250;2
+196655;11.12.23;BF1549;Clothing;Male;21;Detroit;No;130;0;130;1;130;4
+156841;12.11.23;BF1551;Ornaments;Male;35;New York;No;15;0;15;2;30;4
+184856;12.02.23;BF1545;Other;Male;21;San Antonio;No;10;0;10;1;10;4
+180507;12.04.23;BF1543;Clothing;Male;18;Toronto;Yes;100;25;125;4;500;3
+151422;11.28.23;BF1548;Clothing;Male;34;Portland;No;65;0;65;1;65;4
+141057;11.14.23;BF1548;Clothing;Male;35;Las Vegas;No;65;0;65;1;65;4
+151258;12.12.23;BF1545;Other;Male;34;Sacramento;No;10;0;10;4;40;4
+122433;12.22.23;BF1544;Other;Male;20;New York;No;9;0;9;2;18;1
+124557;12.12.23;BF1544;Other;Female;29;Pittsburgh;No;9;0;9;1;9;2
+190617;11.12.23;BF1551;Ornaments;Male;19;San Antonio;No;15;0;15;5;75;5
+182205;12.26.23;BF1546;Clothing;Male;21;Portland;No;118;0;118;1;118;5
+175748;11.12.23;BF1548;Clothing;Female;18;San Francisco;No;65;0;65;4;260;4
+199030;11.19.23;BF1544;Other;Female;23;London;Yes;9;40;49;4;196;5
+132611;12.10.23;BF1554;Ornaments;Male;30;Sacramento;No;20;0;20;1;20;3
+138781;12.26.23;BF1543;Clothing;Male;26;San Antonio;No;100;0;100;1;100;4
+199993;12.26.23;BF1549;Clothing;Male;28;Memphis;No;130;0;130;1;130;1
+144476;12.23.23;BF1549;Clothing;Female;27;Manchester;Yes;130;40;170;1;170;2
+188751;11.25.23;BF1543;Clothing;Male;34;Toronto;Yes;100;25;125;1;125;2
+179716;12.17.23;BF1545;Other;Male;32;Miami;No;10;0;10;2;20;4
+153580;12.26.23;BF1548;Clothing;Male;22;Detroit;No;65;0;65;4;260;3
+130812;11.17.23;BF1554;Ornaments;Female;25;New York;No;20;0;20;1;20;5
+138366;11.25.23;BF1546;Clothing;Male;21;Pittsburgh;No;118;0;118;1;118;1
+140521;12.25.23;BF1545;Other;Male;34;Paris;Yes;10;50;60;1;60;1
+177955;12.16.23;BF1550;Clothing;Male;28;Las Vegas;No;97;0;97;1;97;4
+142818;11.21.23;BF1551;Ornaments;Female;29;London;Yes;15;40;55;3;165;4
+158633;12.31.23;BF1545;Other;Male;26;London;Yes;10;40;50;1;50;5
+146974;12.05.23;BF1548;Clothing;Male;26;Cardiff;Yes;65;40;105;1;105;1
+150372;11.25.23;BF1543;Clothing;Male;28;Cleveland;No;100;0;100;3;300;4
+165601;11.11.23;BF1550;Clothing;Male;19;Toronto;Yes;97;25;122;1;122;2
+121448;12.11.23;BF1551;Ornaments;Female;27;Cardiff;Yes;15;40;55;3;165;3
+180490;12.23.23;BF1555;Other;Male;33;San Antonio;No;23;0;23;1;23;3
+155042;12.08.23;BF1547;Ornaments;Male;21;Miami;No;32;0;32;2;64;1
+146516;12.15.23;BF1549;Clothing;Female;24;Detroit;No;130;0;130;1;130;5
+131242;12.18.23;BF1545;Other;Male;27;Austin;No;10;0;10;4;40;1
+167244;11.23.23;BF1551;Ornaments;Female;18;Paris;Yes;15;50;65;1;65;4
+169656;12.07.23;BF1550;Clothing;Female;30;Miami;No;97;0;97;1;97;1
+186442;11.05.23;BF1547;Ornaments;Female;20;Portland;No;32;0;32;4;128;2
+133956;12.25.23;BF1554;Ornaments;Male;19;Miami;No;20;0;20;1;20;5
+150687;11.18.23;BF1551;Ornaments;Male;31;Liverpool;Yes;15;40;55;1;55;4
+182342;11.30.23;BF1550;Clothing;Male;19;Memphis;No;97;0;97;1;97;5
+156527;11.23.23;BF1552;Ornaments;Male;26;New Jersey;No;45;0;45;3;135;2
+170857;12.24.23;BF1543;Clothing;Female;28;Pittsburgh;No;100;0;100;1;100;2
+172586;12.14.23;BF1544;Other;Male;31;New Jersey;No;9;0;9;1;9;2
+161029;11.18.23;BF1550;Clothing;Male;31;San Francisco;No;97;0;97;1;97;2
+168943;11.29.23;BF1544;Other;Male;21;San Francisco;No;9;0;9;3;27;5
+159114;11.24.23;BF1550;Clothing;Male;29;Cleveland;No;97;0;97;1;97;2
+126250;11.18.23;BF1551;Ornaments;Female;32;Cleveland;No;15;0;15;4;60;5
+186131;12.17.23;BF1548;Clothing;Male;31;Detroit;No;65;0;65;1;65;3
+170396;11.29.23;BF1548;Clothing;Male;34;Austin;No;65;0;65;1;65;3
+150549;11.20.23;BF1552;Ornaments;Male;22;Pittsburgh;No;45;0;45;2;90;1
+173634;11.14.23;BF1544;Other;Male;24;New Jersey;No;9;0;9;1;9;3
+154797;12.10.23;BF1546;Clothing;Female;32;New Jersey;No;118;0;118;2;236;1
+155301;11.11.23;BF1545;Other;Female;20;Paris;Yes;10;50;60;1;60;1
+131701;11.08.23;BF1552;Ornaments;Female;18;Detroit;No;45;0;45;1;45;1
+164618;11.11.23;BF1551;Ornaments;Male;24;Las Vegas;No;15;0;15;1;15;1
+170705;12.01.23;BF1554;Ornaments;Female;29;Austin;No;20;0;20;2;40;3
+196951;11.28.23;BF1546;Clothing;Male;27;San Francisco;No;118;0;118;1;118;4
+146724;12.17.23;BF1551;Ornaments;Male;27;New York;No;15;0;15;4;60;5
+155845;11.22.23;BF1554;Ornaments;Male;32;San Antonio;No;20;0;20;3;60;1
+145923;11.12.23;BF1545;Other;Male;30;San Francisco;No;10;0;10;1;10;1
+121556;11.13.23;BF1551;Ornaments;Male;26;Dublin;Yes;15;40;55;1;55;4
+135515;12.14.23;BF1551;Ornaments;Male;29;Sacramento;No;15;0;15;5;75;3
+181836;11.18.23;BF1545;Other;Male;21;Montreal;Yes;10;25;35;1;35;3
+123601;11.30.23;BF1551;Ornaments;Male;25;New Delhi;Yes;15;70;85;1;85;2
+177685;11.24.23;BF1552;Ornaments;Male;24;Austin;No;45;0;45;1;45;4
+165637;12.13.23;BF1550;Clothing;Male;33;Cardiff;Yes;97;40;137;3;411;5
+185171;12.14.23;BF1543;Clothing;Female;22;Miami;No;100;0;100;2;200;4
+180408;11.05.23;BF1545;Other;Male;32;Portland;No;10;0;10;4;40;5
+160045;12.12.23;BF1543;Clothing;Male;21;San Francisco;No;100;0;100;2;200;4
+149520;11.30.23;BF1547;Ornaments;Male;30;Dublin;Yes;32;40;72;1;72;3
+188494;11.20.23;BF1550;Clothing;Male;34;Pittsburgh;No;97;0;97;1;97;4
+132095;12.22.23;BF1543;Clothing;Male;20;New York;No;100;0;100;1;100;4
+167669;12.16.23;BF1548;Clothing;Male;34;Detroit;No;65;0;65;4;260;5
+162623;11.19.23;BF1545;Other;Male;23;Memphis;No;10;0;10;1;10;5
+199468;12.11.23;BF1549;Clothing;Female;19;Miami;No;130;0;130;1;130;4
+178455;11.11.23;BF1553;Ornaments;Female;23;Miami;No;50;0;50;1;50;4
+121927;11.23.23;BF1548;Clothing;Male;24;Sacramento;No;65;0;65;1;65;2
+154959;12.19.23;BF1546;Clothing;Male;34;Portland;No;118;0;118;1;118;4
+139190;12.22.23;BF1547;Ornaments;Male;33;Pittsburgh;No;32;0;32;3;96;4
+185661;11.24.23;BF1553;Ornaments;Male;32;Portland;No;50;0;50;3;150;5
+168411;12.24.23;BF1548;Clothing;Male;18;Portland;No;65;0;65;2;130;3
+123340;11.12.23;BF1553;Ornaments;Male;34;San Francisco;No;50;0;50;1;50;5
+170846;11.17.23;BF1546;Clothing;Male;21;Cleveland;No;118;0;118;2;236;2
+144932;12.04.23;BF1543;Clothing;Female;22;Portland;No;100;0;100;2;200;1
+127291;12.19.23;BF1548;Clothing;Male;32;Dublin;Yes;65;40;105;2;210;1
+126373;11.16.23;BF1552;Ornaments;Male;34;Manchester;Yes;45;40;85;2;170;2
+181472;12.15.23;BF1551;Ornaments;Male;34;Portland;No;15;0;15;1;15;5
+181333;11.25.23;BF1550;Clothing;Male;21;Sydney;Yes;97;100;197;1;197;5
+166689;11.07.23;BF1555;Other;Male;22;Sydney;Yes;23;100;123;1;123;3
+128573;12.04.23;BF1544;Other;Female;23;Cleveland;No;9;0;9;1;9;5
+140911;11.21.23;BF1551;Ornaments;Male;29;Pittsburgh;No;15;0;15;1;15;5
+156589;11.22.23;BF1551;Ornaments;Male;27;Detroit;No;15;0;15;1;15;4
+176196;11.05.23;BF1551;Ornaments;Male;25;Sacramento;No;15;0;15;1;15;1
+183781;12.09.23;BF1545;Other;Male;32;Las Vegas;No;10;0;10;1;10;5
+122196;12.24.23;BF1551;Ornaments;Male;35;San Francisco;No;15;0;15;1;15;4
+120434;12.27.23;BF1550;Clothing;Male;34;Las Vegas;No;97;0;97;1;97;3
+188240;12.14.23;BF1546;Clothing;Male;33;Detroit;No;118;0;118;1;118;4
+194787;12.28.23;BF1548;Clothing;Male;28;New Jersey;No;65;0;65;5;325;5
+139445;11.11.23;BF1546;Clothing;Female;23;Austin;No;118;0;118;1;118;5
+121316;11.17.23;BF1553;Ornaments;Male;19;Portland;No;50;0;50;2;100;4
+144664;12.04.23;BF1543;Clothing;Male;33;London;Yes;100;40;140;1;140;5
+128898;12.27.23;BF1554;Ornaments;Male;34;Sacramento;No;20;0;20;1;20;5
+143314;12.15.23;BF1554;Ornaments;Male;27;Memphis;No;20;0;20;1;20;1
+121322;11.23.23;BF1554;Ornaments;Male;32;Portland;No;20;0;20;1;20;3
+144101;11.11.23;BF1551;Ornaments;Female;31;Sydney;Yes;15;100;115;1;115;3
+195757;11.22.23;BF1549;Clothing;Male;19;Cleveland;No;130;0;130;1;130;4
+193775;12.27.23;BF1551;Ornaments;Female;32;Cleveland;No;15;0;15;5;75;4
+149443;11.20.23;BF1547;Ornaments;Male;22;San Francisco;No;32;0;32;1;32;1
+135827;11.07.23;BF1550;Clothing;Male;18;New York;No;97;0;97;1;97;4
+130553;12.04.23;BF1550;Clothing;Male;31;Cardiff;Yes;97;40;137;1;137;1
+143177;12.29.23;BF1548;Clothing;Male;28;Detroit;No;65;0;65;2;130;4
+130364;11.06.23;BF1554;Ornaments;Female;29;San Francisco;No;20;0;20;2;40;2
+155757;11.17.23;BF1554;Ornaments;Male;25;New York;No;20;0;20;1;20;5
+180021;11.10.23;BF1553;Ornaments;Female;34;Detroit;No;50;0;50;4;200;2
+199530;12.19.23;BF1552;Ornaments;Male;23;Portland;No;45;0;45;1;45;5
+165424;12.23.23;BF1550;Clothing;Male;35;Miami;No;97;0;97;4;388;4
+167902;12.06.23;BF1548;Clothing;Male;35;Montreal;Yes;65;25;90;2;180;4
+169568;12.03.23;BF1554;Ornaments;Male;19;San Francisco;No;20;0;20;1;20;5
+194231;11.20.23;BF1544;Other;Male;32;Miami;No;9;0;9;1;9;5
+152192;11.17.23;BF1547;Ornaments;Male;23;San Francisco;No;32;0;32;5;160;4
+143036;12.27.23;BF1550;Clothing;Male;18;New York;No;97;0;97;4;388;5
+149424;12.30.23;BF1552;Ornaments;Male;27;Dublin;Yes;45;40;85;1;85;5
+194736;11.15.23;BF1551;Ornaments;Male;30;Miami;No;15;0;15;1;15;2
+121729;12.16.23;BF1550;Clothing;Female;26;Memphis;No;97;0;97;1;97;2
+182029;12.02.23;BF1548;Clothing;Male;30;Portland;No;65;0;65;1;65;3
+177814;12.04.23;BF1553;Ornaments;Male;34;Las Vegas;No;50;0;50;3;150;4
+142919;11.18.23;BF1550;Clothing;Male;30;San Francisco;No;97;0;97;1;97;4
+187669;11.21.23;BF1544;Other;Male;24;Mumbai;Yes;9;70;79;1;79;1
+198373;11.18.23;BF1554;Ornaments;Male;24;Pittsburgh;No;20;0;20;3;60;1
+140607;11.14.23;BF1551;Ornaments;Female;21;Detroit;No;15;0;15;1;15;5
+151849;11.06.23;BF1551;Ornaments;Male;21;Pittsburgh;No;15;0;15;4;60;1
+120056;11.25.23;BF1548;Clothing;Male;32;Pittsburgh;No;65;0;65;1;65;3
+159068;11.23.23;BF1550;Clothing;Female;24;Cardiff;Yes;97;40;137;2;274;4
+138279;11.06.23;BF1548;Clothing;Male;26;Montreal;Yes;65;25;90;3;270;3
+170092;11.24.23;BF1549;Clothing;Male;31;Cleveland;No;130;0;130;1;130;4
+126424;12.31.23;BF1549;Clothing;Female;23;Detroit;No;130;0;130;1;130;5
+153787;11.07.23;BF1551;Ornaments;Female;32;San Antonio;No;15;0;15;1;15;2
+156787;12.10.23;BF1544;Other;Male;30;Austin;No;9;0;9;1;9;3
+149592;11.22.23;BF1545;Other;Male;31;Manchester;Yes;10;40;50;1;50;4
+176441;12.18.23;BF1548;Clothing;Male;24;Liverpool;Yes;65;40;105;2;210;5
+199428;11.15.23;BF1548;Clothing;Male;34;Sacramento;No;65;0;65;1;65;1
+189235;12.21.23;BF1548;Clothing;Female;32;New York;No;65;0;65;1;65;1
+169007;12.10.23;BF1551;Ornaments;Male;28;Portland;No;15;0;15;1;15;4
+190109;12.24.23;BF1552;Ornaments;Male;33;Detroit;No;45;0;45;1;45;4
+120715;11.13.23;BF1555;Other;Male;23;Detroit;No;23;0;23;1;23;5
+169781;12.23.23;BF1545;Other;Male;21;Las Vegas;No;10;0;10;1;10;4
+127557;11.11.23;BF1551;Ornaments;Female;24;Montreal;Yes;15;25;40;4;160;5
+151318;12.18.23;BF1545;Other;Female;19;Toronto;Yes;10;25;35;3;105;5
+158214;12.25.23;BF1550;Clothing;Male;26;Glasgow;Yes;97;40;137;1;137;5
+162372;11.17.23;BF1545;Other;Male;30;Mumbai;Yes;10;70;80;2;160;3
+128297;11.18.23;BF1551;Ornaments;Female;24;Sacramento;No;15;0;15;1;15;2
+168232;12.04.23;BF1548;Clothing;Male;35;New York;No;65;0;65;1;65;4
+142774;12.02.23;BF1543;Clothing;Male;30;Cleveland;No;100;0;100;1;100;3
+169112;12.28.23;BF1549;Clothing;Male;33;Glasgow;Yes;130;40;170;1;170;3
+127808;11.23.23;BF1551;Ornaments;Female;29;Toronto;Yes;15;25;40;1;40;1
+138308;11.27.23;BF1550;Clothing;Male;24;London;Yes;97;40;137;2;274;5
+199054;12.19.23;BF1552;Ornaments;Male;26;San Antonio;No;45;0;45;1;45;4
+165103;11.06.23;BF1548;Clothing;Female;25;Las Vegas;No;65;0;65;2;130;5
+126719;11.15.23;BF1549;Clothing;Female;19;Pittsburgh;No;130;0;130;1;130;1
+127034;12.29.23;BF1550;Clothing;Male;26;Montreal;Yes;97;25;122;1;122;3
+143849;11.18.23;BF1543;Clothing;Male;23;Memphis;No;100;0;100;2;200;3
+139919;12.15.23;BF1550;Clothing;Male;32;Sacramento;No;97;0;97;1;97;5
+161200;12.17.23;BF1548;Clothing;Male;29;San Francisco;No;65;0;65;5;325;2
+134040;12.22.23;BF1543;Clothing;Male;21;Sacramento;No;100;0;100;1;100;4
+155844;12.26.23;BF1550;Clothing;Male;23;London;Yes;97;40;137;2;274;5
+192821;12.25.23;BF1544;Other;Male;23;Las Vegas;No;9;0;9;1;9;4
+184584;12.10.23;BF1554;Ornaments;Male;30;New Jersey;No;20;0;20;3;60;4
+124220;12.05.23;BF1545;Other;Male;30;San Francisco;No;10;0;10;5;50;5
+136043;11.25.23;BF1547;Ornaments;Male;20;Manchester;Yes;32;40;72;1;72;1
+197560;12.31.23;BF1548;Clothing;Male;25;Sacramento;No;65;0;65;1;65;5
+141391;12.29.23;BF1546;Clothing;Female;20;Manchester;Yes;118;40;158;1;158;2
+177500;11.05.23;BF1551;Ornaments;Male;32;Glasgow;Yes;15;40;55;1;55;5
+183434;11.14.23;BF1548;Clothing;Female;22;Miami;No;65;0;65;1;65;4
+158892;11.29.23;BF1545;Other;Male;33;Pittsburgh;No;10;0;10;1;10;5
+179922;11.21.23;BF1551;Ornaments;Male;30;Portland;No;15;0;15;1;15;3
+178596;11.06.23;BF1548;Clothing;Female;33;Las Vegas;No;65;0;65;3;195;2
+126568;11.27.23;BF1553;Ornaments;Male;23;Cleveland;No;50;0;50;2;100;3
+162322;12.04.23;BF1551;Ornaments;Male;19;Paris;Yes;15;50;65;1;65;5
+177470;12.22.23;BF1552;Ornaments;Male;35;Las Vegas;No;45;0;45;1;45;5
+178754;11.08.23;BF1550;Clothing;Male;19;London;Yes;97;40;137;1;137;4
+152714;12.26.23;BF1544;Other;Female;23;Portland;No;9;0;9;1;9;5
+149859;12.26.23;BF1544;Other;Female;35;Memphis;No;9;0;9;5;45;5
+180415;12.04.23;BF1551;Ornaments;Male;21;New York;No;15;0;15;3;45;1
+187675;11.23.23;BF1548;Clothing;Female;20;Dublin;Yes;65;40;105;1;105;4
+177423;12.21.23;BF1548;Clothing;Female;18;New Delhi;Yes;65;70;135;1;135;4
+154036;12.13.23;BF1545;Other;Male;35;Memphis;No;10;0;10;1;10;2
+177481;11.19.23;BF1548;Clothing;Male;18;Paris;Yes;65;50;115;1;115;5
+170912;12.19.23;BF1549;Clothing;Male;34;Detroit;No;130;0;130;1;130;1
+184790;11.22.23;BF1551;Ornaments;Male;24;New York;No;15;0;15;2;30;4
+149490;12.30.23;BF1553;Ornaments;Female;18;San Antonio;No;50;0;50;1;50;5
+140450;12.26.23;BF1548;Clothing;Male;20;Dublin;Yes;65;40;105;1;105;2
+174477;12.16.23;BF1554;Ornaments;Male;33;Cardiff;Yes;20;40;60;2;120;5
+141233;12.26.23;BF1550;Clothing;Male;20;Paris;Yes;97;50;147;1;147;5
+150039;12.28.23;BF1551;Ornaments;Male;29;Mumbai;Yes;15;70;85;4;340;2
+143418;12.12.23;BF1544;Other;Male;29;New York;No;9;0;9;1;9;3
+149269;11.19.23;BF1553;Ornaments;Male;26;New Delhi;Yes;50;70;120;4;480;3
+139741;12.24.23;BF1548;Clothing;Male;28;Austin;No;65;0;65;1;65;4
+197896;12.18.23;BF1554;Ornaments;Male;24;San Antonio;No;20;0;20;1;20;5
+135327;12.29.23;BF1550;Clothing;Male;34;Cleveland;No;97;0;97;1;97;1
+122686;11.15.23;BF1544;Other;Male;23;Dublin;Yes;9;40;49;4;196;3
+146075;11.14.23;BF1550;Clothing;Male;23;San Francisco;No;97;0;97;1;97;4
+197888;12.02.23;BF1544;Other;Male;23;Las Vegas;No;9;0;9;1;9;4
+190867;12.24.23;BF1548;Clothing;Male;23;Manchester;Yes;65;40;105;1;105;4
+163515;11.07.23;BF1548;Clothing;Male;23;Sydney;Yes;65;100;165;1;165;2
+186637;12.22.23;BF1545;Other;Male;24;New York;No;10;0;10;2;20;3
+146217;11.17.23;BF1545;Other;Male;34;Memphis;No;10;0;10;2;20;3
+170822;12.12.23;BF1548;Clothing;Female;26;Glasgow;Yes;65;40;105;2;210;4
+180972;11.07.23;BF1547;Ornaments;Male;24;New Jersey;No;32;0;32;3;96;1
+134982;12.16.23;BF1553;Ornaments;Female;33;Manchester;Yes;50;40;90;2;180;1
+165013;12.17.23;BF1550;Clothing;Female;20;Portland;No;97;0;97;2;194;4
+160072;12.22.23;BF1551;Ornaments;Female;24;San Francisco;No;15;0;15;1;15;1
+185345;11.06.23;BF1554;Ornaments;Male;29;San Francisco;No;20;0;20;1;20;3
+160077;11.24.23;BF1545;Other;Male;34;San Francisco;No;10;0;10;4;40;4
+155135;11.24.23;BF1555;Other;Male;26;San Francisco;No;23;0;23;1;23;5
+134280;11.09.23;BF1551;Ornaments;Female;33;Portland;No;15;0;15;1;15;1
+183544;12.12.23;BF1545;Other;Female;21;Detroit;No;10;0;10;1;10;4
+120471;12.05.23;BF1551;Ornaments;Male;21;Dublin;Yes;15;40;55;2;110;4
+193588;12.10.23;BF1550;Clothing;Male;21;Dublin;Yes;97;40;137;3;411;5
+159776;12.15.23;BF1554;Ornaments;Male;21;Las Vegas;No;20;0;20;3;60;1
+178662;12.20.23;BF1554;Ornaments;Female;29;Pittsburgh;No;20;0;20;1;20;4
+125911;11.10.23;BF1548;Clothing;Male;22;Memphis;No;65;0;65;1;65;4
+170456;12.24.23;BF1549;Clothing;Female;35;New York;No;130;0;130;1;130;4
+185925;11.24.23;BF1552;Ornaments;Female;34;New York;No;45;0;45;2;90;1
+144763;11.21.23;BF1554;Ornaments;Male;19;Sacramento;No;20;0;20;3;60;5
+179114;11.21.23;BF1546;Clothing;Male;20;Memphis;No;118;0;118;1;118;4
+181915;11.15.23;BF1552;Ornaments;Male;18;San Antonio;No;45;0;45;2;90;5
+194656;12.13.23;BF1552;Ornaments;Female;19;San Francisco;No;45;0;45;3;135;4
+164568;12.30.23;BF1548;Clothing;Male;30;Miami;No;65;0;65;1;65;5
+164711;12.17.23;BF1543;Clothing;Female;31;Mumbai;Yes;100;70;170;2;340;3
+169768;12.04.23;BF1554;Ornaments;Male;24;Manchester;Yes;20;40;60;1;60;4
+148462;12.17.23;BF1545;Other;Female;25;Pittsburgh;No;10;0;10;1;10;2
+120691;11.23.23;BF1550;Clothing;Male;34;Liverpool;Yes;97;40;137;1;137;5
+160850;12.08.23;BF1548;Clothing;Male;31;Memphis;No;65;0;65;1;65;3
+168216;12.07.23;BF1554;Ornaments;Male;26;Sydney;Yes;20;100;120;2;240;2
+185974;11.19.23;BF1548;Clothing;Female;35;New Jersey;No;65;0;65;1;65;5
+184236;12.02.23;BF1551;Ornaments;Female;23;Portland;No;15;0;15;1;15;1
+155870;12.20.23;BF1553;Ornaments;Male;30;San Antonio;No;50;0;50;1;50;1
+154344;12.08.23;BF1543;Clothing;Female;31;Austin;No;100;0;100;1;100;2
+120938;11.27.23;BF1548;Clothing;Male;22;New York;No;65;0;65;1;65;2
+183498;11.21.23;BF1543;Clothing;Male;20;Austin;No;100;0;100;1;100;1
+144774;12.31.23;BF1548;Clothing;Male;23;Las Vegas;No;65;0;65;1;65;3
+169298;11.26.23;BF1552;Ornaments;Male;33;Portland;No;45;0;45;1;45;5
+132566;12.26.23;BF1548;Clothing;Male;27;Cardiff;Yes;65;40;105;1;105;4
+152045;11.13.23;BF1550;Clothing;Male;18;Cleveland;No;97;0;97;1;97;1
+129347;11.06.23;BF1548;Clothing;Male;28;Sacramento;No;65;0;65;1;65;4
+178741;12.02.23;BF1545;Other;Female;20;Pittsburgh;No;10;0;10;1;10;2
+132836;12.13.23;BF1552;Ornaments;Male;33;Sydney;Yes;45;100;145;1;145;4
+165673;12.17.23;BF1549;Clothing;Male;21;Montreal;Yes;130;25;155;3;465;5
+156678;11.20.23;BF1550;Clothing;Male;24;Detroit;No;97;0;97;1;97;2
+179708;12.06.23;BF1546;Clothing;Male;20;Portland;No;118;0;118;1;118;4
+137238;12.05.23;BF1544;Other;Male;24;Pittsburgh;No;9;0;9;1;9;5
+168594;11.20.23;BF1549;Clothing;Male;35;Liverpool;Yes;130;40;170;1;170;4
+165704;12.31.23;BF1545;Other;Male;21;Mumbai;Yes;10;70;80;1;80;4
+172777;11.17.23;BF1551;Ornaments;Male;31;San Francisco;No;15;0;15;1;15;5
+166932;12.15.23;BF1543;Clothing;Male;33;New Jersey;No;100;0;100;2;200;1
+198375;12.04.23;BF1548;Clothing;Male;23;San Francisco;No;65;0;65;3;195;4
+123649;12.05.23;BF1547;Ornaments;Female;30;New York;No;32;0;32;3;96;1
+160282;12.13.23;BF1551;Ornaments;Male;28;Portland;No;15;0;15;1;15;3
+165162;12.09.23;BF1549;Clothing;Female;30;Montreal;Yes;130;25;155;1;155;4
+177399;12.25.23;BF1544;Other;Female;21;Sacramento;No;9;0;9;1;9;3
+142446;12.30.23;BF1548;Clothing;Male;26;Cleveland;No;65;0;65;2;130;3
+124791;12.04.23;BF1545;Other;Male;32;Portland;No;10;0;10;3;30;5
+169586;11.12.23;BF1550;Clothing;Male;23;San Francisco;No;97;0;97;3;291;4
+140748;12.12.23;BF1554;Ornaments;Male;22;Memphis;No;20;0;20;4;80;1
+162807;12.11.23;BF1547;Ornaments;Female;35;Pittsburgh;No;32;0;32;2;64;4
+130544;12.12.23;BF1550;Clothing;Male;26;Las Vegas;No;97;0;97;1;97;4
+191676;12.06.23;BF1544;Other;Male;23;Liverpool;Yes;9;40;49;2;98;1
+186040;11.14.23;BF1551;Ornaments;Male;18;New York;No;15;0;15;2;30;1
+170868;11.12.23;BF1548;Clothing;Male;32;New Jersey;No;65;0;65;2;130;2
+189443;12.26.23;BF1546;Clothing;Male;23;New Jersey;No;118;0;118;1;118;3
+181275;12.05.23;BF1550;Clothing;Female;32;Toronto;Yes;97;25;122;2;244;5
+190359;11.25.23;BF1549;Clothing;Male;31;San Francisco;No;130;0;130;1;130;4
+166185;12.09.23;BF1545;Other;Male;23;Cardiff;Yes;10;40;50;1;50;5
+186248;12.12.23;BF1544;Other;Male;18;San Antonio;No;9;0;9;1;9;3
+149509;11.19.23;BF1548;Clothing;Male;30;Cardiff;Yes;65;40;105;1;105;1
+153501;11.28.23;BF1550;Clothing;Male;20;Portland;No;97;0;97;1;97;5
+156157;11.27.23;BF1548;Clothing;Male;29;San Francisco;No;65;0;65;1;65;5
+189239;12.29.23;BF1554;Ornaments;Male;33;Detroit;No;20;0;20;2;40;4
+197483;12.16.23;BF1548;Clothing;Male;34;New York;No;65;0;65;3;195;5
+166524;12.25.23;BF1548;Clothing;Male;28;Cardiff;Yes;65;40;105;4;420;5
+149891;12.05.23;BF1543;Clothing;Male;34;Miami;No;100;0;100;2;200;2
+182836;12.30.23;BF1545;Other;Male;25;Memphis;No;10;0;10;1;10;4
+157919;11.16.23;BF1548;Clothing;Male;24;Glasgow;Yes;65;40;105;4;420;5
+168053;12.13.23;BF1548;Clothing;Female;20;Las Vegas;No;65;0;65;1;65;4
+140740;12.26.23;BF1545;Other;Male;35;Cleveland;No;10;0;10;1;10;5
+155464;12.03.23;BF1551;Ornaments;Female;25;Las Vegas;No;15;0;15;3;45;5
+198736;12.26.23;BF1548;Clothing;Male;33;Mumbai;Yes;65;70;135;1;135;5
+168640;11.22.23;BF1543;Clothing;Male;21;New Jersey;No;100;0;100;1;100;3
+128321;12.10.23;BF1553;Ornaments;Male;19;Pittsburgh;No;50;0;50;1;50;5
+122551;12.22.23;BF1548;Clothing;Female;19;Detroit;No;65;0;65;1;65;1
+125820;11.13.23;BF1548;Clothing;Male;23;San Antonio;No;65;0;65;1;65;5
+146172;12.17.23;BF1548;Clothing;Male;26;Liverpool;Yes;65;40;105;1;105;5
+164106;12.08.23;BF1544;Other;Female;34;Memphis;No;9;0;9;3;27;4
+183032;11.05.23;BF1548;Clothing;Male;24;Portland;No;65;0;65;5;325;4
+170863;11.13.23;BF1548;Clothing;Male;31;Toronto;Yes;65;25;90;1;90;4
+199274;12.13.23;BF1553;Ornaments;Male;34;Cardiff;Yes;50;40;90;3;270;5
+164419;12.05.23;BF1551;Ornaments;Male;27;Liverpool;Yes;15;40;55;4;220;1
+186025;12.04.23;BF1554;Ornaments;Male;21;Miami;No;20;0;20;2;40;5
+176028;11.21.23;BF1550;Clothing;Female;28;Liverpool;Yes;97;40;137;1;137;4
+152092;12.17.23;BF1549;Clothing;Female;34;London;Yes;130;40;170;2;340;4
+148985;12.21.23;BF1552;Ornaments;Female;20;Cleveland;No;45;0;45;2;90;2
+145604;11.20.23;BF1548;Clothing;Female;19;Las Vegas;No;65;0;65;1;65;1
+123679;12.23.23;BF1543;Clothing;Male;30;Toronto;Yes;100;25;125;2;250;5
+174766;12.16.23;BF1543;Clothing;Male;28;Memphis;No;100;0;100;2;200;4
+123014;11.05.23;BF1546;Clothing;Female;21;New Delhi;Yes;118;70;188;1;188;3
+158481;11.16.23;BF1543;Clothing;Female;22;Las Vegas;No;100;0;100;1;100;4
+194889;12.30.23;BF1544;Other;Female;34;Pittsburgh;No;9;0;9;3;27;5
+175341;11.06.23;BF1548;Clothing;Male;27;Las Vegas;No;65;0;65;1;65;4
+191440;11.12.23;BF1548;Clothing;Male;24;Dublin;Yes;65;40;105;5;525;3
+150985;12.07.23;BF1544;Other;Male;22;Dublin;Yes;9;40;49;3;147;5
+123784;11.05.23;BF1551;Ornaments;Female;20;Portland;No;15;0;15;1;15;4
+173178;11.18.23;BF1548;Clothing;Female;22;Toronto;Yes;65;25;90;1;90;5
+137644;11.07.23;BF1548;Clothing;Male;27;Sacramento;No;65;0;65;1;65;2
+184524;12.28.23;BF1550;Clothing;Male;24;Sacramento;No;97;0;97;2;194;3
+159038;12.17.23;BF1555;Other;Male;18;New Jersey;No;23;0;23;3;69;4
+168118;12.27.23;BF1547;Ornaments;Male;29;Sacramento;No;32;0;32;1;32;5
+193728;11.23.23;BF1548;Clothing;Male;29;Cleveland;No;65;0;65;1;65;1
+165732;11.20.23;BF1544;Other;Male;20;Miami;No;9;0;9;2;18;4
+198677;11.26.23;BF1546;Clothing;Male;18;Memphis;No;118;0;118;1;118;4
+146469;12.29.23;BF1548;Clothing;Male;21;New Jersey;No;65;0;65;4;260;5
+131756;12.30.23;BF1550;Clothing;Female;22;Cleveland;No;97;0;97;1;97;5
+185745;12.23.23;BF1545;Other;Male;18;Austin;No;10;0;10;1;10;4
+149793;11.08.23;BF1543;Clothing;Male;21;Austin;No;100;0;100;2;200;3
+192913;11.05.23;BF1551;Ornaments;Male;18;Austin;No;15;0;15;1;15;4
+131724;12.18.23;BF1549;Clothing;Female;21;Manchester;Yes;130;40;170;1;170;5
+172119;12.13.23;BF1543;Clothing;Female;22;Las Vegas;No;100;0;100;1;100;4
+146528;12.27.23;BF1543;Clothing;Female;33;New York;No;100;0;100;2;200;3
+141601;12.08.23;BF1548;Clothing;Male;33;Austin;No;65;0;65;4;260;2
+143388;12.15.23;BF1554;Ornaments;Male;28;Las Vegas;No;20;0;20;1;20;1
+193971;12.24.23;BF1544;Other;Male;21;Las Vegas;No;9;0;9;1;9;5
+154899;12.13.23;BF1552;Ornaments;Male;34;New York;No;45;0;45;1;45;4
+169462;11.30.23;BF1543;Clothing;Female;34;New York;No;100;0;100;1;100;4
+171209;11.10.23;BF1551;Ornaments;Male;30;Miami;No;15;0;15;1;15;2
+160872;11.25.23;BF1548;Clothing;Male;34;New Jersey;No;65;0;65;1;65;4
+150149;12.14.23;BF1551;Ornaments;Male;26;Pittsburgh;No;15;0;15;1;15;4
+191484;12.22.23;BF1549;Clothing;Male;30;New York;No;130;0;130;1;130;5
+178266;12.28.23;BF1546;Clothing;Male;30;Paris;Yes;118;50;168;2;336;5
+175633;12.23.23;BF1543;Clothing;Male;24;San Francisco;No;100;0;100;4;400;4
+197813;11.10.23;BF1543;Clothing;Female;24;Montreal;Yes;100;25;125;1;125;4
+199435;12.10.23;BF1545;Other;Male;35;Liverpool;Yes;10;40;50;1;50;1
+126737;12.12.23;BF1544;Other;Male;33;Dublin;Yes;9;40;49;1;49;5
+189093;11.07.23;BF1544;Other;Male;21;San Antonio;No;9;0;9;1;9;4
+176646;11.30.23;BF1550;Clothing;Male;31;London;Yes;97;40;137;1;137;5
+122503;12.05.23;BF1554;Ornaments;Male;19;New Jersey;No;20;0;20;2;40;4
+183941;12.04.23;BF1548;Clothing;Male;25;Liverpool;Yes;65;40;105;4;420;4
+137571;12.07.23;BF1554;Ornaments;Male;28;Austin;No;20;0;20;1;20;4
+181700;11.07.23;BF1550;Clothing;Male;20;New York;No;97;0;97;1;97;2
+129539;12.04.23;BF1551;Ornaments;Male;19;New Delhi;Yes;15;70;85;2;170;5
+153332;12.23.23;BF1551;Ornaments;Male;22;Detroit;No;15;0;15;1;15;5
+120421;11.23.23;BF1551;Ornaments;Male;25;Sacramento;No;15;0;15;1;15;1
+168751;12.02.23;BF1548;Clothing;Male;19;Memphis;No;65;0;65;1;65;3
+182819;12.15.23;BF1550;Clothing;Female;20;Miami;No;97;0;97;2;194;4
+170133;11.15.23;BF1543;Clothing;Male;29;Sacramento;No;100;0;100;1;100;3
+130550;12.16.23;BF1550;Clothing;Female;25;San Antonio;No;97;0;97;1;97;4
+181834;12.19.23;BF1550;Clothing;Female;31;San Francisco;No;97;0;97;1;97;5
+169822;11.11.23;BF1554;Ornaments;Male;25;Memphis;No;20;0;20;2;40;4
+127319;11.14.23;BF1550;Clothing;Male;28;Liverpool;Yes;97;40;137;1;137;1
+159179;12.08.23;BF1547;Ornaments;Male;35;Detroit;No;32;0;32;1;32;5
+149019;11.11.23;BF1544;Other;Male;19;New Delhi;Yes;9;70;79;1;79;4
+179343;11.17.23;BF1554;Ornaments;Female;29;New York;No;20;0;20;1;20;2
+156080;12.28.23;BF1547;Ornaments;Male;22;Las Vegas;No;32;0;32;2;64;4
+156581;11.30.23;BF1548;Clothing;Male;33;San Antonio;No;65;0;65;1;65;4
+195600;11.29.23;BF1545;Other;Female;30;Mumbai;Yes;10;70;80;3;240;3
+151773;12.30.23;BF1544;Other;Male;18;San Antonio;No;9;0;9;1;9;3
+127282;12.12.23;BF1544;Other;Female;28;Mumbai;Yes;9;70;79;5;395;3
+189833;11.08.23;BF1548;Clothing;Female;24;Cleveland;No;65;0;65;3;195;2
+123934;12.28.23;BF1544;Other;Male;21;Las Vegas;No;9;0;9;1;9;3
+160895;12.13.23;BF1543;Clothing;Male;20;Montreal;Yes;100;25;125;1;125;5
+124503;11.23.23;BF1551;Ornaments;Male;21;New Jersey;No;15;0;15;1;15;4
+141156;12.31.23;BF1548;Clothing;Male;33;Montreal;Yes;65;25;90;1;90;3
+196923;11.21.23;BF1551;Ornaments;Male;32;Dublin;Yes;15;40;55;1;55;5
+120535;11.20.23;BF1548;Clothing;Male;20;San Francisco;No;65;0;65;1;65;5
+189916;12.22.23;BF1545;Other;Male;28;Sacramento;No;10;0;10;2;20;5
+199014;11.26.23;BF1554;Ornaments;Female;23;Sydney;Yes;20;100;120;4;480;3
+134478;11.30.23;BF1550;Clothing;Female;23;New York;No;97;0;97;5;485;2
+126246;11.21.23;BF1551;Ornaments;Female;31;New Jersey;No;15;0;15;3;45;5
+199704;12.13.23;BF1551;Ornaments;Male;35;New Jersey;No;15;0;15;1;15;3
+157194;12.03.23;BF1548;Clothing;Female;35;Miami;No;65;0;65;3;195;5
+199749;12.24.23;BF1548;Clothing;Male;19;San Antonio;No;65;0;65;1;65;3
+185015;12.17.23;BF1550;Clothing;Male;18;Cardiff;Yes;97;40;137;1;137;4
+161621;11.13.23;BF1545;Other;Male;30;San Antonio;No;10;0;10;2;20;4
+133704;12.14.23;BF1543;Clothing;Female;30;Cardiff;Yes;100;40;140;1;140;4
+149398;12.20.23;BF1547;Ornaments;Female;35;Detroit;No;32;0;32;1;32;3
+170047;12.02.23;BF1553;Ornaments;Male;34;New York;No;50;0;50;1;50;5
+128273;12.26.23;BF1550;Clothing;Male;32;New Jersey;No;97;0;97;1;97;1
+166145;12.25.23;BF1550;Clothing;Male;23;New Jersey;No;97;0;97;1;97;5
+176172;12.17.23;BF1553;Ornaments;Male;19;Manchester;Yes;50;40;90;1;90;1
+139330;11.13.23;BF1548;Clothing;Female;22;New Delhi;Yes;65;70;135;2;270;2
+154062;11.28.23;BF1551;Ornaments;Male;23;San Antonio;No;15;0;15;1;15;1
+155756;11.09.23;BF1548;Clothing;Female;25;San Antonio;No;65;0;65;3;195;3
+153466;12.04.23;BF1554;Ornaments;Female;28;Portland;No;20;0;20;1;20;3
+171111;11.20.23;BF1551;Ornaments;Male;26;Sacramento;No;15;0;15;5;75;2
+157271;11.13.23;BF1551;Ornaments;Male;31;San Francisco;No;15;0;15;2;30;1
+122577;12.01.23;BF1550;Clothing;Male;25;New Jersey;No;97;0;97;1;97;4
+155643;12.01.23;BF1550;Clothing;Male;18;New York;No;97;0;97;1;97;4
+182330;11.27.23;BF1548;Clothing;Male;20;Portland;No;65;0;65;1;65;4
+174349;12.25.23;BF1547;Ornaments;Male;25;Miami;No;32;0;32;1;32;4
+158761;11.26.23;BF1548;Clothing;Male;33;San Francisco;No;65;0;65;2;130;5
+162756;11.14.23;BF1551;Ornaments;Male;32;Miami;No;15;0;15;1;15;2
+170563;12.09.23;BF1548;Clothing;Female;29;Liverpool;Yes;65;40;105;3;315;5
+178682;11.22.23;BF1543;Clothing;Male;24;Montreal;Yes;100;25;125;1;125;5
+199699;11.09.23;BF1543;Clothing;Male;33;Memphis;No;100;0;100;1;100;3
+122979;11.09.23;BF1546;Clothing;Female;27;Detroit;No;118;0;118;1;118;4
+168314;12.27.23;BF1544;Other;Male;28;Dublin;Yes;9;40;49;2;98;3
+130709;12.17.23;BF1546;Clothing;Male;22;Paris;Yes;118;50;168;1;168;4
+123096;11.19.23;BF1548;Clothing;Male;27;Sacramento;No;65;0;65;1;65;3
+129608;11.16.23;BF1552;Ornaments;Male;20;Cleveland;No;45;0;45;2;90;4
+172102;11.15.23;BF1545;Other;Male;22;Miami;No;10;0;10;1;10;4
+189897;11.27.23;BF1545;Other;Male;22;San Antonio;No;10;0;10;1;10;5
+179790;11.24.23;BF1549;Clothing;Male;20;Sydney;Yes;130;100;230;2;460;4
+199255;12.31.23;BF1548;Clothing;Male;32;Portland;No;65;0;65;1;65;4
+179088;11.22.23;BF1544;Other;Male;35;Sacramento;No;9;0;9;1;9;3
+179380;11.11.23;BF1551;Ornaments;Male;34;New York;No;15;0;15;1;15;1
+129847;12.30.23;BF1546;Clothing;Female;26;Pittsburgh;No;118;0;118;4;472;5
+159269;12.01.23;BF1554;Ornaments;Male;26;San Antonio;No;20;0;20;1;20;4
+179434;11.15.23;BF1551;Ornaments;Male;34;Pittsburgh;No;15;0;15;3;45;3
+144286;12.06.23;BF1555;Other;Male;25;San Francisco;No;23;0;23;2;46;3
+168626;11.26.23;BF1554;Ornaments;Male;21;Sydney;Yes;20;100;120;4;480;4
+125747;11.08.23;BF1547;Ornaments;Male;23;Portland;No;32;0;32;1;32;5
+180990;12.31.23;BF1545;Other;Male;19;Las Vegas;No;10;0;10;1;10;3
+151718;12.01.23;BF1547;Ornaments;Male;21;Mumbai;Yes;32;70;102;2;204;4
+142299;12.22.23;BF1550;Clothing;Female;26;Miami;No;97;0;97;1;97;4
+126411;11.15.23;BF1548;Clothing;Male;24;Portland;No;65;0;65;1;65;2
+155633;11.12.23;BF1543;Clothing;Male;34;New Jersey;No;100;0;100;1;100;3
+153073;12.11.23;BF1547;Ornaments;Male;26;Detroit;No;32;0;32;5;160;1
+126604;11.26.23;BF1545;Other;Male;35;Glasgow;Yes;10;40;50;4;200;5
+181236;12.20.23;BF1543;Clothing;Male;30;San Francisco;No;100;0;100;1;100;5
+150836;11.29.23;BF1549;Clothing;Female;26;Miami;No;130;0;130;1;130;1
+182322;12.20.23;BF1551;Ornaments;Male;33;Las Vegas;No;15;0;15;2;30;5
+194968;12.04.23;BF1551;Ornaments;Male;24;New York;No;15;0;15;1;15;3
+142189;11.28.23;BF1554;Ornaments;Female;26;Toronto;Yes;20;25;45;1;45;5
+161000;11.08.23;BF1545;Other;Female;32;Toronto;Yes;10;25;35;1;35;4
+191429;11.16.23;BF1548;Clothing;Male;30;Liverpool;Yes;65;40;105;1;105;3
+187031;11.08.23;BF1550;Clothing;Male;31;Dublin;Yes;97;40;137;1;137;5
+142360;12.05.23;BF1545;Other;Male;35;Pittsburgh;No;10;0;10;2;20;5
+151907;11.11.23;BF1554;Ornaments;Male;32;New Delhi;Yes;20;70;90;1;90;5
+121275;11.07.23;BF1547;Ornaments;Male;18;Sacramento;No;32;0;32;1;32;4
+157961;12.08.23;BF1548;Clothing;Female;32;Detroit;No;65;0;65;1;65;2
+137084;11.30.23;BF1546;Clothing;Male;26;Las Vegas;No;118;0;118;4;472;4
+169401;12.30.23;BF1549;Clothing;Male;22;Montreal;Yes;130;25;155;2;310;1
+182201;12.30.23;BF1548;Clothing;Female;20;New Jersey;No;65;0;65;2;130;4
+159197;12.30.23;BF1555;Other;Male;19;San Antonio;No;23;0;23;1;23;2
+184803;12.15.23;BF1551;Ornaments;Male;23;Liverpool;Yes;15;40;55;1;55;4
+157086;12.16.23;BF1551;Ornaments;Male;24;San Francisco;No;15;0;15;1;15;4
+179057;12.10.23;BF1554;Ornaments;Male;33;San Antonio;No;20;0;20;1;20;1
+123406;11.22.23;BF1551;Ornaments;Male;19;Cardiff;Yes;15;40;55;1;55;5
+151205;11.18.23;BF1545;Other;Male;22;Las Vegas;No;10;0;10;1;10;5
+189773;12.31.23;BF1551;Ornaments;Male;19;Miami;No;15;0;15;1;15;1
+168250;12.10.23;BF1554;Ornaments;Male;24;Cleveland;No;20;0;20;3;60;3
+137219;11.23.23;BF1547;Ornaments;Male;19;Dublin;Yes;32;40;72;1;72;1
+130466;12.12.23;BF1549;Clothing;Female;30;Austin;No;130;0;130;2;260;1
+177260;12.01.23;BF1548;Clothing;Male;18;Pittsburgh;No;65;0;65;1;65;5
+145813;12.26.23;BF1544;Other;Male;22;San Antonio;No;9;0;9;2;18;4
+178738;11.21.23;BF1550;Clothing;Female;34;Montreal;Yes;97;25;122;3;366;4
+189714;12.29.23;BF1546;Clothing;Male;29;New Jersey;No;118;0;118;2;236;3
+161381;12.14.23;BF1552;Ornaments;Male;32;Portland;No;45;0;45;1;45;2
+196779;11.06.23;BF1551;Ornaments;Male;22;New Jersey;No;15;0;15;2;30;1
+127909;11.10.23;BF1550;Clothing;Male;27;San Antonio;No;97;0;97;1;97;5
+131661;12.25.23;BF1543;Clothing;Male;28;Montreal;Yes;100;25;125;2;250;3
+125249;12.16.23;BF1545;Other;Male;23;Cleveland;No;10;0;10;1;10;1
+128571;12.06.23;BF1553;Ornaments;Male;18;Cleveland;No;50;0;50;1;50;5
+159364;12.05.23;BF1548;Clothing;Male;18;Cleveland;No;65;0;65;3;195;4
+122496;11.05.23;BF1552;Ornaments;Male;22;Portland;No;45;0;45;1;45;5
+139048;12.01.23;BF1548;Clothing;Female;27;Dublin;Yes;65;40;105;1;105;4
+148105;11.08.23;BF1553;Ornaments;Female;33;Austin;No;50;0;50;1;50;1
+156748;12.06.23;BF1551;Ornaments;Female;23;Cleveland;No;15;0;15;1;15;5
+168848;11.29.23;BF1548;Clothing;Female;20;Portland;No;65;0;65;3;195;5
+159630;12.17.23;BF1550;Clothing;Male;35;Memphis;No;97;0;97;2;194;4
+188448;11.25.23;BF1543;Clothing;Female;20;Montreal;Yes;100;25;125;1;125;4
+139241;12.09.23;BF1543;Clothing;Male;18;Glasgow;Yes;100;40;140;1;140;4
+169269;11.22.23;BF1545;Other;Male;21;Pittsburgh;No;10;0;10;1;10;4
+125755;11.13.23;BF1548;Clothing;Male;27;Liverpool;Yes;65;40;105;3;315;5
+168606;12.08.23;BF1548;Clothing;Female;25;New York;No;65;0;65;4;260;1
+143721;12.23.23;BF1550;Clothing;Male;19;Toronto;Yes;97;25;122;3;366;1
+175218;11.20.23;BF1548;Clothing;Male;29;Detroit;No;65;0;65;1;65;5
+177645;11.26.23;BF1544;Other;Male;23;Paris;Yes;9;50;59;4;236;1
+162336;12.26.23;BF1548;Clothing;Male;32;Cleveland;No;65;0;65;2;130;1
+178434;12.07.23;BF1549;Clothing;Female;28;Las Vegas;No;130;0;130;2;260;1
+171344;11.06.23;BF1550;Clothing;Female;25;Dublin;Yes;97;40;137;1;137;4
+181062;12.26.23;BF1543;Clothing;Male;28;Detroit;No;100;0;100;1;100;5
+161536;11.30.23;BF1552;Ornaments;Male;33;Memphis;No;45;0;45;1;45;4
+123185;11.27.23;BF1543;Clothing;Male;22;Toronto;Yes;100;25;125;1;125;4
+176521;12.09.23;BF1549;Clothing;Male;28;New Jersey;No;130;0;130;1;130;5
+187768;11.19.23;BF1554;Ornaments;Male;28;New York;No;20;0;20;3;60;5
+163543;12.30.23;BF1546;Clothing;Male;29;Austin;No;118;0;118;2;236;3
+199474;11.05.23;BF1543;Clothing;Female;20;Cardiff;Yes;100;40;140;1;140;4
+156683;12.25.23;BF1552;Ornaments;Male;25;Austin;No;45;0;45;1;45;1
+173155;12.26.23;BF1548;Clothing;Male;32;Cleveland;No;65;0;65;2;130;4
+135292;11.20.23;BF1543;Clothing;Male;25;New York;No;100;0;100;4;400;5
+131273;12.11.23;BF1548;Clothing;Male;32;Cardiff;Yes;65;40;105;1;105;4
+145706;12.06.23;BF1544;Other;Female;19;Portland;No;9;0;9;3;27;5
+156283;12.18.23;BF1548;Clothing;Male;35;Detroit;No;65;0;65;4;260;4
+138893;12.27.23;BF1543;Clothing;Female;26;Austin;No;100;0;100;1;100;3
+169558;12.29.23;BF1548;Clothing;Male;25;Miami;No;65;0;65;1;65;4
+166809;12.17.23;BF1554;Ornaments;Male;19;New Delhi;Yes;20;70;90;5;450;3
+176033;11.27.23;BF1548;Clothing;Male;23;San Francisco;No;65;0;65;1;65;4
+133822;12.20.23;BF1543;Clothing;Male;19;Pittsburgh;No;100;0;100;1;100;3
+154508;12.28.23;BF1548;Clothing;Male;22;Memphis;No;65;0;65;2;130;3
+159606;11.29.23;BF1551;Ornaments;Male;33;New York;No;15;0;15;1;15;1
+145375;11.17.23;BF1543;Clothing;Male;18;Sydney;Yes;100;100;200;1;200;3
+129810;12.27.23;BF1547;Ornaments;Male;22;New York;No;32;0;32;1;32;1
+179664;12.15.23;BF1551;Ornaments;Male;29;New Jersey;No;15;0;15;1;15;5
+168497;12.13.23;BF1543;Clothing;Male;33;London;Yes;100;40;140;5;700;5
+135198;11.07.23;BF1544;Other;Male;31;New York;No;9;0;9;1;9;3
+139218;12.08.23;BF1548;Clothing;Female;28;Austin;No;65;0;65;1;65;5
+182386;12.10.23;BF1550;Clothing;Female;33;Austin;No;97;0;97;1;97;4
+175661;11.18.23;BF1548;Clothing;Male;35;Sacramento;No;65;0;65;2;130;2
+147965;12.30.23;BF1547;Ornaments;Male;30;Detroit;No;32;0;32;1;32;4
+141758;11.25.23;BF1543;Clothing;Male;35;Manchester;Yes;100;40;140;1;140;5
+181403;12.17.23;BF1550;Clothing;Male;34;Cleveland;No;97;0;97;1;97;1
+121741;11.21.23;BF1548;Clothing;Male;34;Portland;No;65;0;65;2;130;1
+129652;12.17.23;BF1551;Ornaments;Male;22;Montreal;Yes;15;25;40;1;40;5
+133596;12.23.23;BF1546;Clothing;Male;22;Las Vegas;No;118;0;118;1;118;5
+146048;11.27.23;BF1553;Ornaments;Male;32;Sydney;Yes;50;100;150;1;150;4
+181964;11.11.23;BF1544;Other;Female;21;New Jersey;No;9;0;9;1;9;4
+184870;11.09.23;BF1543;Clothing;Male;33;Paris;Yes;100;50;150;1;150;5
+194338;12.27.23;BF1551;Ornaments;Male;24;Manchester;Yes;15;40;55;3;165;4
+128334;11.13.23;BF1548;Clothing;Female;33;Detroit;No;65;0;65;1;65;4
+122294;11.05.23;BF1543;Clothing;Male;24;San Francisco;No;100;0;100;1;100;4
+145721;11.27.23;BF1544;Other;Male;29;Pittsburgh;No;9;0;9;5;45;5
+137757;11.15.23;BF1543;Clothing;Male;26;New Jersey;No;100;0;100;1;100;5
+175794;11.06.23;BF1548;Clothing;Male;27;New York;No;65;0;65;1;65;3
+148311;12.26.23;BF1546;Clothing;Male;22;Memphis;No;118;0;118;1;118;4
+177948;12.29.23;BF1548;Clothing;Female;28;Portland;No;65;0;65;1;65;5
+151531;11.10.23;BF1543;Clothing;Male;34;Toronto;Yes;100;25;125;1;125;2
+193822;12.06.23;BF1550;Clothing;Male;25;Las Vegas;No;97;0;97;3;291;5
+187451;12.25.23;BF1550;Clothing;Female;35;San Antonio;No;97;0;97;3;291;5
+196087;12.27.23;BF1548;Clothing;Male;19;Sacramento;No;65;0;65;1;65;1
+172349;11.30.23;BF1554;Ornaments;Male;29;New Delhi;Yes;20;70;90;1;90;4
+121236;12.08.23;BF1548;Clothing;Male;18;Sacramento;No;65;0;65;1;65;4
+149909;11.20.23;BF1551;Ornaments;Male;23;Glasgow;Yes;15;40;55;1;55;1
+174281;11.18.23;BF1545;Other;Male;27;Mumbai;Yes;10;70;80;1;80;5
+197538;12.23.23;BF1551;Ornaments;Female;21;San Antonio;No;15;0;15;1;15;3
+196364;12.18.23;BF1548;Clothing;Female;24;London;Yes;65;40;105;1;105;4
+128032;11.07.23;BF1548;Clothing;Male;27;Pittsburgh;No;65;0;65;1;65;5
+174869;12.10.23;BF1544;Other;Female;22;Detroit;No;9;0;9;1;9;5
+123654;12.18.23;BF1543;Clothing;Male;34;Austin;No;100;0;100;2;200;3
+179838;12.11.23;BF1548;Clothing;Male;30;Paris;Yes;65;50;115;2;230;4
+179305;12.08.23;BF1546;Clothing;Male;23;Las Vegas;No;118;0;118;1;118;5
+143050;11.13.23;BF1548;Clothing;Male;27;New Jersey;No;65;0;65;3;195;5
+179162;11.25.23;BF1548;Clothing;Male;25;Memphis;No;65;0;65;3;195;5
+163130;12.22.23;BF1551;Ornaments;Male;26;Pittsburgh;No;15;0;15;1;15;5
+138213;12.27.23;BF1548;Clothing;Male;21;Detroit;No;65;0;65;2;130;4
+155225;11.22.23;BF1548;Clothing;Male;26;Glasgow;Yes;65;40;105;2;210;2
+150361;11.05.23;BF1550;Clothing;Male;31;San Francisco;No;97;0;97;3;291;4
+179909;11.11.23;BF1548;Clothing;Male;34;Sacramento;No;65;0;65;1;65;4
+141636;12.28.23;BF1549;Clothing;Male;18;Dublin;Yes;130;40;170;3;510;4
+136332;12.09.23;BF1551;Ornaments;Male;28;Sacramento;No;15;0;15;1;15;5
+120852;12.08.23;BF1548;Clothing;Female;26;Cardiff;Yes;65;40;105;1;105;5
+180534;11.06.23;BF1551;Ornaments;Male;22;Miami;No;15;0;15;1;15;3
+176437;11.13.23;BF1546;Clothing;Male;32;Dublin;Yes;118;40;158;2;316;1
+135334;11.05.23;BF1544;Other;Male;28;Montreal;Yes;9;25;34;1;34;5
+153358;12.23.23;BF1548;Clothing;Female;19;Dublin;Yes;65;40;105;1;105;4
+140331;11.24.23;BF1551;Ornaments;Male;23;Detroit;No;15;0;15;1;15;4
+167211;12.26.23;BF1554;Ornaments;Male;21;San Francisco;No;20;0;20;1;20;3
+142032;11.18.23;BF1544;Other;Male;24;Pittsburgh;No;9;0;9;2;18;3
+128988;11.30.23;BF1545;Other;Female;34;Paris;Yes;10;50;60;1;60;4
+135608;12.12.23;BF1548;Clothing;Female;26;Cleveland;No;65;0;65;1;65;4
+130064;12.22.23;BF1548;Clothing;Female;22;Mumbai;Yes;65;70;135;1;135;5
+120237;11.25.23;BF1552;Ornaments;Male;18;Glasgow;Yes;45;40;85;3;255;2
+169762;11.29.23;BF1555;Other;Female;33;Cardiff;Yes;23;40;63;1;63;5
+187352;12.07.23;BF1553;Ornaments;Male;28;Paris;Yes;50;50;100;1;100;5
+161467;11.12.23;BF1544;Other;Male;30;New Delhi;Yes;9;70;79;1;79;5
+150523;12.09.23;BF1550;Clothing;Male;22;Manchester;Yes;97;40;137;4;548;1
+157724;12.25.23;BF1544;Other;Female;19;Mumbai;Yes;9;70;79;2;158;2
+196854;11.14.23;BF1548;Clothing;Male;20;New York;No;65;0;65;1;65;2
+131152;11.12.23;BF1544;Other;Male;27;San Francisco;No;9;0;9;1;9;1
+133454;11.24.23;BF1544;Other;Female;25;Las Vegas;No;9;0;9;1;9;1
+171929;12.27.23;BF1551;Ornaments;Female;20;New Delhi;Yes;15;70;85;1;85;1
+128948;11.15.23;BF1548;Clothing;Male;30;San Francisco;No;65;0;65;1;65;3
+184076;11.29.23;BF1550;Clothing;Male;23;Las Vegas;No;97;0;97;2;194;1
+178055;11.20.23;BF1543;Clothing;Male;20;New York;No;100;0;100;1;100;3
+147924;12.16.23;BF1544;Other;Male;27;Miami;No;9;0;9;2;18;4
+143937;12.25.23;BF1548;Clothing;Male;34;Toronto;Yes;65;25;90;2;180;5
+139315;11.30.23;BF1548;Clothing;Male;32;Portland;No;65;0;65;1;65;4
+142872;12.13.23;BF1549;Clothing;Female;25;Austin;No;130;0;130;4;520;1
+187622;12.21.23;BF1551;Ornaments;Male;20;New Jersey;No;15;0;15;1;15;1
+195779;11.27.23;BF1548;Clothing;Male;31;New York;No;65;0;65;2;130;3
+130884;11.05.23;BF1550;Clothing;Male;26;Cardiff;Yes;97;40;137;1;137;3
+185532;12.22.23;BF1547;Ornaments;Male;28;Portland;No;32;0;32;1;32;3
+148763;11.28.23;BF1544;Other;Male;32;Paris;Yes;9;50;59;1;59;2
+126802;11.28.23;BF1549;Clothing;Male;31;Detroit;No;130;0;130;1;130;4
+182611;11.30.23;BF1548;Clothing;Male;24;New Delhi;Yes;65;70;135;3;405;5
+121551;11.28.23;BF1548;Clothing;Male;25;Austin;No;65;0;65;1;65;1
+142233;11.09.23;BF1548;Clothing;Male;21;Dublin;Yes;65;40;105;1;105;2
+176297;11.10.23;BF1548;Clothing;Male;18;Manchester;Yes;65;40;105;1;105;4
+126833;12.19.23;BF1550;Clothing;Female;23;San Antonio;No;97;0;97;1;97;5
+136425;12.29.23;BF1543;Clothing;Female;28;New Delhi;Yes;100;70;170;3;510;5
+182124;12.13.23;BF1550;Clothing;Male;35;San Antonio;No;97;0;97;1;97;4
+183499;12.29.23;BF1554;Ornaments;Female;26;Mumbai;Yes;20;70;90;2;180;5
+160547;12.13.23;BF1552;Ornaments;Male;34;Cardiff;Yes;45;40;85;1;85;3
+178213;11.09.23;BF1550;Clothing;Male;29;Sacramento;No;97;0;97;2;194;5
+195999;12.05.23;BF1545;Other;Female;34;San Antonio;No;10;0;10;1;10;4
+142896;12.24.23;BF1544;Other;Male;26;New York;No;9;0;9;2;18;1
+139546;12.21.23;BF1544;Other;Male;24;Toronto;Yes;9;25;34;4;136;3
+137802;11.29.23;BF1544;Other;Female;35;Miami;No;9;0;9;1;9;4
+129888;11.18.23;BF1551;Ornaments;Male;24;Montreal;Yes;15;25;40;1;40;4
+136596;11.21.23;BF1546;Clothing;Male;24;Portland;No;118;0;118;1;118;1
+144556;12.07.23;BF1549;Clothing;Female;31;New York;No;130;0;130;4;520;5
+163537;12.29.23;BF1550;Clothing;Female;33;New Jersey;No;97;0;97;1;97;1
+170390;12.28.23;BF1551;Ornaments;Male;31;Cleveland;No;15;0;15;1;15;1
+196243;12.27.23;BF1548;Clothing;Male;24;Liverpool;Yes;65;40;105;3;315;4
+145553;11.24.23;BF1553;Ornaments;Male;26;Detroit;No;50;0;50;1;50;2
+141530;11.11.23;BF1543;Clothing;Male;27;Portland;No;100;0;100;1;100;1
+158810;11.27.23;BF1551;Ornaments;Male;24;Manchester;Yes;15;40;55;3;165;5
+131617;11.27.23;BF1551;Ornaments;Female;34;New Delhi;Yes;15;70;85;1;85;3
+124618;11.16.23;BF1543;Clothing;Female;34;San Antonio;No;100;0;100;1;100;3
+146488;12.17.23;BF1548;Clothing;Male;31;San Francisco;No;65;0;65;1;65;5
+125025;11.25.23;BF1554;Ornaments;Male;33;Las Vegas;No;20;0;20;5;100;5
+153533;11.18.23;BF1544;Other;Male;25;New Jersey;No;9;0;9;1;9;5
+196071;11.11.23;BF1543;Clothing;Male;24;Miami;No;100;0;100;1;100;4
+152264;11.27.23;BF1550;Clothing;Female;33;San Antonio;No;97;0;97;1;97;4
+143347;11.27.23;BF1551;Ornaments;Male;35;New York;No;15;0;15;3;45;3
+137168;12.23.23;BF1551;Ornaments;Male;34;Las Vegas;No;15;0;15;1;15;5
+148573;12.04.23;BF1544;Other;Male;28;Memphis;No;9;0;9;4;36;4
+133222;11.09.23;BF1555;Other;Male;25;Cardiff;Yes;23;40;63;1;63;3
+193124;12.31.23;BF1550;Clothing;Male;25;Cardiff;Yes;97;40;137;1;137;5
+177155;11.15.23;BF1548;Clothing;Male;29;Austin;No;65;0;65;1;65;3
+166340;12.20.23;BF1543;Clothing;Male;28;New Jersey;No;100;0;100;1;100;5
+172782;12.03.23;BF1551;Ornaments;Male;34;Cleveland;No;15;0;15;4;60;5
+145059;12.21.23;BF1544;Other;Female;28;New York;No;9;0;9;1;9;3
+120659;11.07.23;BF1552;Ornaments;Female;23;Glasgow;Yes;45;40;85;3;255;4
+168570;11.11.23;BF1547;Ornaments;Male;24;Sacramento;No;32;0;32;2;64;4
+157512;12.29.23;BF1554;Ornaments;Male;22;San Antonio;No;20;0;20;4;80;1
+142549;12.17.23;BF1546;Clothing;Female;30;Miami;No;118;0;118;1;118;3
+150314;11.26.23;BF1546;Clothing;Male;18;San Francisco;No;118;0;118;1;118;5
+192008;11.09.23;BF1551;Ornaments;Male;34;San Antonio;No;15;0;15;3;45;2
+174658;12.25.23;BF1554;Ornaments;Male;27;Glasgow;Yes;20;40;60;1;60;4
+146643;12.04.23;BF1553;Ornaments;Male;28;London;Yes;50;40;90;2;180;5
+131203;12.26.23;BF1552;Ornaments;Male;20;Pittsburgh;No;45;0;45;1;45;5
+130291;11.23.23;BF1550;Clothing;Female;20;Sydney;Yes;97;100;197;1;197;1
+186541;11.22.23;BF1544;Other;Male;20;Austin;No;9;0;9;3;27;3
+169777;11.16.23;BF1551;Ornaments;Male;22;New Jersey;No;15;0;15;1;15;3
+187569;12.26.23;BF1545;Other;Male;32;Portland;No;10;0;10;1;10;2
+158889;12.25.23;BF1544;Other;Male;31;London;Yes;9;40;49;1;49;1
+191024;11.19.23;BF1553;Ornaments;Female;24;Austin;No;50;0;50;1;50;5
+156543;12.09.23;BF1544;Other;Female;30;New Delhi;Yes;9;70;79;1;79;1
+145994;12.28.23;BF1544;Other;Male;22;Miami;No;9;0;9;1;9;3
+174925;12.26.23;BF1550;Clothing;Male;27;London;Yes;97;40;137;1;137;5
+174542;11.21.23;BF1550;Clothing;Male;30;Portland;No;97;0;97;1;97;1
+154552;12.15.23;BF1550;Clothing;Male;18;Paris;Yes;97;50;147;1;147;5
+169000;12.08.23;BF1547;Ornaments;Female;21;Cleveland;No;32;0;32;2;64;3
+139878;12.07.23;BF1548;Clothing;Male;26;Detroit;No;65;0;65;1;65;3
+166179;12.05.23;BF1546;Clothing;Male;33;Portland;No;118;0;118;3;354;1
+153477;12.24.23;BF1546;Clothing;Male;25;San Francisco;No;118;0;118;1;118;5
+153138;11.23.23;BF1548;Clothing;Male;27;Sacramento;No;65;0;65;2;130;3
+198821;12.15.23;BF1544;Other;Female;21;Toronto;Yes;9;25;34;3;102;5
+180312;11.13.23;BF1543;Clothing;Male;28;New Jersey;No;100;0;100;1;100;3
+127363;12.15.23;BF1553;Ornaments;Male;22;London;Yes;50;40;90;2;180;5
+139977;11.18.23;BF1543;Clothing;Female;24;London;Yes;100;40;140;5;700;4
+184740;12.27.23;BF1550;Clothing;Female;21;San Antonio;No;97;0;97;1;97;5
+181573;12.09.23;BF1548;Clothing;Male;18;London;Yes;65;40;105;4;420;1
+144073;12.08.23;BF1549;Clothing;Male;25;San Antonio;No;130;0;130;5;650;4
+130717;11.28.23;BF1543;Clothing;Male;34;Cleveland;No;100;0;100;1;100;1
+148366;11.23.23;BF1548;Clothing;Male;19;Mumbai;Yes;65;70;135;1;135;5
+122304;12.01.23;BF1551;Ornaments;Male;30;Las Vegas;No;15;0;15;1;15;2
+161099;11.14.23;BF1543;Clothing;Male;18;Memphis;No;100;0;100;4;400;4
+168159;12.05.23;BF1548;Clothing;Male;34;Toronto;Yes;65;25;90;1;90;5
+194848;12.08.23;BF1554;Ornaments;Female;18;San Francisco;No;20;0;20;1;20;4
+195874;11.19.23;BF1547;Ornaments;Male;24;Austin;No;32;0;32;1;32;1
+133708;11.07.23;BF1552;Ornaments;Female;23;New York;No;45;0;45;1;45;4
+179539;12.22.23;BF1547;Ornaments;Male;20;Austin;No;32;0;32;1;32;5
+146084;12.01.23;BF1547;Ornaments;Female;24;Glasgow;Yes;32;40;72;3;216;2
+132901;12.23.23;BF1544;Other;Female;28;Sydney;Yes;9;100;109;1;109;5
+162624;12.27.23;BF1543;Clothing;Male;29;Dublin;Yes;100;40;140;1;140;2
+188857;12.29.23;BF1550;Clothing;Female;28;Toronto;Yes;97;25;122;1;122;1
+157037;11.29.23;BF1547;Ornaments;Female;33;Cleveland;No;32;0;32;1;32;5
+128295;12.31.23;BF1547;Ornaments;Male;26;Portland;No;32;0;32;3;96;3
+130128;11.13.23;BF1554;Ornaments;Male;18;Detroit;No;20;0;20;1;20;4
+173845;11.22.23;BF1546;Clothing;Male;27;Pittsburgh;No;118;0;118;4;472;5
+122616;11.17.23;BF1551;Ornaments;Male;18;San Antonio;No;15;0;15;3;45;4
+171690;11.26.23;BF1549;Clothing;Male;20;New York;No;130;0;130;2;260;5
+133283;12.08.23;BF1544;Other;Male;19;Portland;No;9;0;9;1;9;5
+120005;12.11.23;BF1548;Clothing;Female;24;Pittsburgh;No;65;0;65;1;65;5
+151114;11.28.23;BF1552;Ornaments;Male;33;Paris;Yes;45;50;95;3;285;1
+148371;11.22.23;BF1549;Clothing;Male;24;New Jersey;No;130;0;130;2;260;1
+185381;11.28.23;BF1544;Other;Male;32;San Antonio;No;9;0;9;1;9;5
+125289;12.18.23;BF1554;Ornaments;Male;25;Sacramento;No;20;0;20;2;40;5
+199288;11.28.23;BF1554;Ornaments;Male;28;Austin;No;20;0;20;1;20;3
+190781;12.15.23;BF1548;Clothing;Male;35;Sydney;Yes;65;100;165;5;825;4
+144760;12.29.23;BF1551;Ornaments;Male;31;Cleveland;No;15;0;15;1;15;4
+167272;11.17.23;BF1555;Other;Female;30;Miami;No;23;0;23;4;92;5
+188101;12.03.23;BF1547;Ornaments;Male;26;Pittsburgh;No;32;0;32;4;128;5
+194580;12.07.23;BF1554;Ornaments;Male;27;Liverpool;Yes;20;40;60;4;240;4
+136880;11.27.23;BF1545;Other;Female;23;New Jersey;No;10;0;10;1;10;2
+143730;12.01.23;BF1549;Clothing;Male;35;New York;No;130;0;130;1;130;4
+146030;11.27.23;BF1544;Other;Male;25;New York;No;9;0;9;3;27;4
+123797;11.14.23;BF1545;Other;Male;35;Austin;No;10;0;10;1;10;3
+136793;11.27.23;BF1543;Clothing;Male;27;San Francisco;No;100;0;100;3;300;3
+150882;11.22.23;BF1554;Ornaments;Male;32;Miami;No;20;0;20;4;80;4
+183226;12.01.23;BF1544;Other;Female;28;San Francisco;No;9;0;9;1;9;5
+138699;11.11.23;BF1554;Ornaments;Male;26;Austin;No;20;0;20;1;20;2
+184446;12.23.23;BF1543;Clothing;Male;24;London;Yes;100;40;140;2;280;4
+124362;11.15.23;BF1547;Ornaments;Female;33;Montreal;Yes;32;25;57;5;285;4
+166649;11.29.23;BF1550;Clothing;Male;21;Toronto;Yes;97;25;122;1;122;4
+167612;12.04.23;BF1551;Ornaments;Female;18;Dublin;Yes;15;40;55;3;165;4
+167813;11.29.23;BF1546;Clothing;Female;31;New York;No;118;0;118;1;118;5
+198241;12.02.23;BF1548;Clothing;Female;27;Cardiff;Yes;65;40;105;2;210;3
+150857;11.07.23;BF1548;Clothing;Male;29;San Francisco;No;65;0;65;3;195;5
+139266;12.25.23;BF1548;Clothing;Male;33;Cardiff;Yes;65;40;105;1;105;3
+124970;11.23.23;BF1553;Ornaments;Male;35;Las Vegas;No;50;0;50;1;50;5
+187796;12.22.23;BF1547;Ornaments;Male;26;Montreal;Yes;32;25;57;5;285;1
+155570;11.15.23;BF1548;Clothing;Female;27;Memphis;No;65;0;65;1;65;3
+174618;11.09.23;BF1552;Ornaments;Male;18;Detroit;No;45;0;45;1;45;3
+141572;12.06.23;BF1551;Ornaments;Female;22;New York;No;15;0;15;1;15;4
+136977;11.20.23;BF1552;Ornaments;Male;32;Miami;No;45;0;45;1;45;3
+181026;12.30.23;BF1547;Ornaments;Male;19;Austin;No;32;0;32;1;32;3
+162478;11.19.23;BF1550;Clothing;Male;20;San Antonio;No;97;0;97;1;97;3
+133884;12.15.23;BF1546;Clothing;Male;24;New Jersey;No;118;0;118;1;118;3
+184362;11.08.23;BF1551;Ornaments;Male;29;Portland;No;15;0;15;1;15;3
+173725;11.15.23;BF1543;Clothing;Female;31;Pittsburgh;No;100;0;100;2;200;4
+129327;12.14.23;BF1548;Clothing;Male;29;Detroit;No;65;0;65;1;65;4
+163251;12.15.23;BF1554;Ornaments;Female;23;Sacramento;No;20;0;20;1;20;3
+156335;12.13.23;BF1543;Clothing;Male;19;Toronto;Yes;100;25;125;1;125;4
+194732;12.09.23;BF1544;Other;Female;35;San Antonio;No;9;0;9;1;9;3
+195237;12.07.23;BF1548;Clothing;Female;34;San Francisco;No;65;0;65;5;325;5
+121031;12.11.23;BF1545;Other;Male;30;San Antonio;No;10;0;10;1;10;4
+187109;12.14.23;BF1554;Ornaments;Female;28;New Delhi;Yes;20;70;90;1;90;5
+182314;11.07.23;BF1544;Other;Male;27;San Antonio;No;9;0;9;1;9;3
+178831;12.05.23;BF1554;Ornaments;Male;23;New Jersey;No;20;0;20;1;20;1
+128473;12.24.23;BF1552;Ornaments;Female;21;Paris;Yes;45;50;95;5;475;1
+198518;11.23.23;BF1547;Ornaments;Male;35;New Delhi;Yes;32;70;102;1;102;5
+154867;12.24.23;BF1547;Ornaments;Female;26;New York;No;32;0;32;1;32;1
+161055;11.20.23;BF1550;Clothing;Female;21;Paris;Yes;97;50;147;4;588;4
+186773;11.08.23;BF1548;Clothing;Female;20;Las Vegas;No;65;0;65;1;65;1
+186888;11.17.23;BF1543;Clothing;Male;24;Toronto;Yes;100;25;125;1;125;1
+171294;12.15.23;BF1549;Clothing;Female;27;Pittsburgh;No;130;0;130;1;130;5
+183376;11.30.23;BF1545;Other;Female;35;Portland;No;10;0;10;1;10;4
+133270;11.09.23;BF1545;Other;Male;29;Detroit;No;10;0;10;1;10;5
+123686;12.04.23;BF1553;Ornaments;Female;21;Manchester;Yes;50;40;90;1;90;1
+174747;11.26.23;BF1543;Clothing;Female;21;Portland;No;100;0;100;1;100;5
+191737;11.24.23;BF1548;Clothing;Male;28;San Antonio;No;65;0;65;1;65;1
+168075;12.28.23;BF1548;Clothing;Male;24;Miami;No;65;0;65;1;65;5
+143064;11.24.23;BF1549;Clothing;Male;30;Austin;No;130;0;130;3;390;4
+147358;12.03.23;BF1544;Other;Male;29;Mumbai;Yes;9;70;79;1;79;4
+155888;12.08.23;BF1548;Clothing;Male;33;Miami;No;65;0;65;1;65;4
+131229;11.20.23;BF1553;Ornaments;Male;34;San Francisco;No;50;0;50;3;150;5
+131209;12.15.23;BF1544;Other;Male;32;Detroit;No;9;0;9;1;9;2
+138008;12.27.23;BF1554;Ornaments;Female;28;Austin;No;20;0;20;1;20;2
+122992;11.16.23;BF1544;Other;Female;30;New York;No;9;0;9;2;18;5
+125512;12.04.23;BF1548;Clothing;Female;28;New Jersey;No;65;0;65;1;65;4
+156600;11.14.23;BF1544;Other;Male;20;Miami;No;9;0;9;1;9;2
+148715;11.22.23;BF1554;Ornaments;Female;21;Memphis;No;20;0;20;2;40;2
+188972;11.07.23;BF1548;Clothing;Male;23;San Francisco;No;65;0;65;2;130;5
+136152;11.22.23;BF1552;Ornaments;Male;31;Las Vegas;No;45;0;45;1;45;3
+135999;12.09.23;BF1554;Ornaments;Female;28;Las Vegas;No;20;0;20;1;20;4
+120462;11.13.23;BF1551;Ornaments;Male;34;London;Yes;15;40;55;1;55;4
+195145;12.11.23;BF1548;Clothing;Male;24;San Antonio;No;65;0;65;1;65;4
+165392;12.29.23;BF1550;Clothing;Female;25;New Delhi;Yes;97;70;167;2;334;4
+160414;12.29.23;BF1544;Other;Male;19;Austin;No;9;0;9;5;45;5
+171281;12.01.23;BF1544;Other;Male;34;New Delhi;Yes;9;70;79;1;79;5
+132846;12.02.23;BF1548;Clothing;Male;31;Paris;Yes;65;50;115;1;115;1
+162250;12.23.23;BF1543;Clothing;Male;22;New York;No;100;0;100;5;500;4
+196793;11.19.23;BF1544;Other;Male;32;San Antonio;No;9;0;9;1;9;4
+155517;11.08.23;BF1548;Clothing;Male;29;London;Yes;65;40;105;4;420;3
+127383;12.30.23;BF1543;Clothing;Male;32;Portland;No;100;0;100;1;100;5
+191181;11.29.23;BF1551;Ornaments;Male;23;Memphis;No;15;0;15;1;15;1
+186658;12.24.23;BF1552;Ornaments;Male;19;Sacramento;No;45;0;45;3;135;4
+199149;12.11.23;BF1544;Other;Male;32;Portland;No;9;0;9;1;9;3
+193172;11.05.23;BF1553;Ornaments;Male;22;Portland;No;50;0;50;1;50;2
+188924;12.20.23;BF1554;Ornaments;Male;35;Glasgow;Yes;20;40;60;2;120;5
+147648;12.21.23;BF1543;Clothing;Male;22;Mumbai;Yes;100;70;170;3;510;5
+144728;11.07.23;BF1544;Other;Female;33;Cardiff;Yes;9;40;49;2;98;3
+160904;12.11.23;BF1550;Clothing;Male;32;Miami;No;97;0;97;1;97;2
+165707;11.06.23;BF1543;Clothing;Male;32;London;Yes;100;40;140;3;420;5
+195715;12.22.23;BF1547;Ornaments;Female;21;Cardiff;Yes;32;40;72;1;72;2
+181660;12.15.23;BF1551;Ornaments;Male;35;London;Yes;15;40;55;3;165;4
+157373;11.15.23;BF1551;Ornaments;Male;30;Mumbai;Yes;15;70;85;1;85;5
+161043;12.10.23;BF1552;Ornaments;Male;24;Montreal;Yes;45;25;70;2;140;4
+165749;11.26.23;BF1550;Clothing;Male;25;Cardiff;Yes;97;40;137;1;137;5
+137507;12.16.23;BF1549;Clothing;Female;31;Portland;No;130;0;130;1;130;5
+126527;12.26.23;BF1543;Clothing;Female;22;Sydney;Yes;100;100;200;1;200;4
+129007;12.11.23;BF1546;Clothing;Male;19;Manchester;Yes;118;40;158;1;158;3
+141581;11.26.23;BF1544;Other;Male;20;Manchester;Yes;9;40;49;5;245;4
+187064;12.12.23;BF1548;Clothing;Male;34;Montreal;Yes;65;25;90;1;90;3
+184203;12.22.23;BF1545;Other;Male;34;New York;No;10;0;10;1;10;4
+157983;12.19.23;BF1550;Clothing;Male;21;Liverpool;Yes;97;40;137;3;411;1
+153281;11.12.23;BF1548;Clothing;Male;21;Miami;No;65;0;65;1;65;1
+157710;11.12.23;BF1550;Clothing;Female;28;Pittsburgh;No;97;0;97;1;97;5
+181118;12.04.23;BF1548;Clothing;Male;25;San Francisco;No;65;0;65;1;65;1
+184993;11.13.23;BF1543;Clothing;Male;31;Paris;Yes;100;50;150;1;150;5
+177887;12.19.23;BF1551;Ornaments;Male;32;New Jersey;No;15;0;15;4;60;3
+147436;12.21.23;BF1548;Clothing;Female;21;Pittsburgh;No;65;0;65;1;65;5
+148050;11.06.23;BF1545;Other;Male;24;Liverpool;Yes;10;40;50;1;50;2
+197111;11.06.23;BF1550;Clothing;Male;33;San Antonio;No;97;0;97;1;97;3
+176740;12.20.23;BF1547;Ornaments;Female;31;New York;No;32;0;32;1;32;2
+186724;12.18.23;BF1548;Clothing;Male;32;Detroit;No;65;0;65;2;130;4
+183769;12.15.23;BF1544;Other;Female;33;Miami;No;9;0;9;4;36;2
+199641;12.09.23;BF1548;Clothing;Male;30;Pittsburgh;No;65;0;65;2;130;3
+143682;12.07.23;BF1548;Clothing;Female;28;Toronto;Yes;65;25;90;1;90;1
+162291;11.24.23;BF1548;Clothing;Female;25;Portland;No;65;0;65;3;195;4
+129718;11.12.23;BF1548;Clothing;Male;34;Portland;No;65;0;65;1;65;5
+189657;11.22.23;BF1548;Clothing;Male;29;Portland;No;65;0;65;2;130;2
+150148;11.06.23;BF1544;Other;Male;24;Mumbai;Yes;9;70;79;1;79;1
+143625;11.06.23;BF1551;Ornaments;Male;25;San Antonio;No;15;0;15;1;15;2
+170181;11.18.23;BF1548;Clothing;Male;19;Cleveland;No;65;0;65;4;260;5
+173724;12.10.23;BF1550;Clothing;Female;31;Detroit;No;97;0;97;3;291;5
+155857;12.08.23;BF1548;Clothing;Male;26;Paris;Yes;65;50;115;1;115;4
+145131;12.28.23;BF1550;Clothing;Female;24;Las Vegas;No;97;0;97;2;194;5
+125178;11.22.23;BF1548;Clothing;Male;21;Mumbai;Yes;65;70;135;2;270;4
+140540;12.04.23;BF1550;Clothing;Female;19;Cleveland;No;97;0;97;2;194;1
+130452;11.27.23;BF1543;Clothing;Female;29;Pittsburgh;No;100;0;100;1;100;4
+126884;11.07.23;BF1549;Clothing;Female;33;Sacramento;No;130;0;130;1;130;2
+167670;11.12.23;BF1544;Other;Male;26;Sacramento;No;9;0;9;3;27;5
+165924;11.19.23;BF1548;Clothing;Male;32;New Delhi;Yes;65;70;135;3;405;4
+143372;12.30.23;BF1543;Clothing;Female;25;Detroit;No;100;0;100;1;100;4
+132138;12.23.23;BF1550;Clothing;Male;20;San Francisco;No;97;0;97;2;194;2
+147183;12.30.23;BF1550;Clothing;Male;24;Las Vegas;No;97;0;97;1;97;5
+125788;12.28.23;BF1544;Other;Male;26;Paris;Yes;9;50;59;3;177;4
+193817;12.31.23;BF1543;Clothing;Male;34;Manchester;Yes;100;40;140;1;140;4
+184194;12.12.23;BF1550;Clothing;Male;29;Memphis;No;97;0;97;2;194;1
+197534;11.15.23;BF1545;Other;Male;25;Detroit;No;10;0;10;3;30;4
+180743;12.21.23;BF1544;Other;Male;21;San Francisco;No;9;0;9;2;18;4
+121132;11.06.23;BF1545;Other;Male;32;San Francisco;No;10;0;10;1;10;5
+158846;12.26.23;BF1554;Ornaments;Male;24;Memphis;No;20;0;20;1;20;4
+159244;12.07.23;BF1543;Clothing;Male;20;Memphis;No;100;0;100;1;100;4
+130683;12.28.23;BF1548;Clothing;Female;29;Liverpool;Yes;65;40;105;1;105;5
+127532;11.25.23;BF1545;Other;Male;24;Manchester;Yes;10;40;50;1;50;4
+120040;12.14.23;BF1554;Ornaments;Female;19;Pittsburgh;No;20;0;20;1;20;3
+186152;12.11.23;BF1548;Clothing;Male;29;Detroit;No;65;0;65;2;130;4
+146174;11.11.23;BF1551;Ornaments;Male;35;Montreal;Yes;15;25;40;1;40;2
+142576;12.11.23;BF1546;Clothing;Male;30;Portland;No;118;0;118;1;118;3
+131322;11.30.23;BF1543;Clothing;Male;29;Glasgow;Yes;100;40;140;4;560;5
+125528;11.25.23;BF1551;Ornaments;Female;29;Sydney;Yes;15;100;115;1;115;4
+166063;11.19.23;BF1551;Ornaments;Female;28;New Jersey;No;15;0;15;1;15;1
+191300;11.07.23;BF1548;Clothing;Female;19;Manchester;Yes;65;40;105;1;105;4
+140076;11.19.23;BF1551;Ornaments;Female;28;Las Vegas;No;15;0;15;1;15;2
+124746;12.04.23;BF1545;Other;Male;29;Paris;Yes;10;50;60;4;240;4
+171614;12.18.23;BF1543;Clothing;Female;30;New Jersey;No;100;0;100;1;100;5
+149719;12.11.23;BF1553;Ornaments;Male;35;Cleveland;No;50;0;50;2;100;5
+177077;11.28.23;BF1544;Other;Male;28;San Francisco;No;9;0;9;4;36;4
+143775;11.27.23;BF1551;Ornaments;Female;19;New York;No;15;0;15;4;60;1
+126323;11.22.23;BF1550;Clothing;Male;31;Memphis;No;97;0;97;1;97;4
+189609;11.07.23;BF1548;Clothing;Female;30;New Delhi;Yes;65;70;135;1;135;2
+194034;12.06.23;BF1544;Other;Male;29;Portland;No;9;0;9;1;9;5
+137795;11.27.23;BF1546;Clothing;Male;32;Memphis;No;118;0;118;3;354;3
+194500;12.21.23;BF1548;Clothing;Male;30;Detroit;No;65;0;65;1;65;1
+167906;12.07.23;BF1545;Other;Female;22;Montreal;Yes;10;25;35;1;35;5
+186068;12.23.23;BF1545;Other;Male;21;Miami;No;10;0;10;1;10;5
+180445;11.10.23;BF1550;Clothing;Female;24;Portland;No;97;0;97;5;485;4
+151842;12.18.23;BF1553;Ornaments;Female;32;San Antonio;No;50;0;50;2;100;4
+177413;11.23.23;BF1548;Clothing;Male;23;San Francisco;No;65;0;65;2;130;3
+175302;11.07.23;BF1548;Clothing;Male;28;Cleveland;No;65;0;65;1;65;4
+135737;11.19.23;BF1553;Ornaments;Female;21;Pittsburgh;No;50;0;50;2;100;1
+189641;11.08.23;BF1548;Clothing;Male;32;New Jersey;No;65;0;65;2;130;3
+172504;12.10.23;BF1543;Clothing;Female;33;Cardiff;Yes;100;40;140;1;140;2
+120633;11.10.23;BF1548;Clothing;Female;32;Las Vegas;No;65;0;65;2;130;2
+155673;12.31.23;BF1545;Other;Male;29;Pittsburgh;No;10;0;10;1;10;2
+127566;12.06.23;BF1547;Ornaments;Male;19;Mumbai;Yes;32;70;102;3;306;4
+196174;12.18.23;BF1543;Clothing;Female;32;Sacramento;No;100;0;100;1;100;3
+172388;12.16.23;BF1543;Clothing;Male;26;New York;No;100;0;100;1;100;5
+182222;11.15.23;BF1551;Ornaments;Male;32;London;Yes;15;40;55;1;55;5
+191238;11.25.23;BF1550;Clothing;Male;28;Detroit;No;97;0;97;1;97;4
+179460;12.09.23;BF1551;Ornaments;Male;35;Mumbai;Yes;15;70;85;3;255;3
+150386;12.18.23;BF1554;Ornaments;Male;24;Cardiff;Yes;20;40;60;2;120;4
+139125;12.13.23;BF1544;Other;Female;20;Sacramento;No;9;0;9;1;9;4
+148768;12.10.23;BF1550;Clothing;Male;24;Cleveland;No;97;0;97;1;97;4
+190247;12.09.23;BF1546;Clothing;Male;30;Sacramento;No;118;0;118;1;118;3
+135945;11.14.23;BF1550;Clothing;Male;35;Cardiff;Yes;97;40;137;1;137;5
+195534;11.20.23;BF1548;Clothing;Male;22;Portland;No;65;0;65;4;260;5
+188211;11.06.23;BF1544;Other;Male;23;Manchester;Yes;9;40;49;1;49;5
+185340;12.06.23;BF1550;Clothing;Male;29;New York;No;97;0;97;1;97;3
+137768;12.02.23;BF1543;Clothing;Male;19;New Jersey;No;100;0;100;1;100;2
+125523;12.07.23;BF1553;Ornaments;Male;28;Las Vegas;No;50;0;50;1;50;5
+123299;11.14.23;BF1544;Other;Male;32;Toronto;Yes;9;25;34;2;68;3
+164578;12.30.23;BF1545;Other;Male;20;New Delhi;Yes;10;70;80;2;160;1
+129848;11.18.23;BF1551;Ornaments;Female;31;Portland;No;15;0;15;1;15;3
+190066;11.17.23;BF1543;Clothing;Female;21;Sydney;Yes;100;100;200;1;200;2
+140696;12.12.23;BF1544;Other;Male;27;Detroit;No;9;0;9;1;9;2
+122301;12.23.23;BF1548;Clothing;Male;19;Manchester;Yes;65;40;105;1;105;4
+139481;11.05.23;BF1549;Clothing;Male;27;New York;No;130;0;130;1;130;4
+195742;12.29.23;BF1550;Clothing;Male;20;London;Yes;97;40;137;1;137;5
+170303;11.28.23;BF1543;Clothing;Male;22;Memphis;No;100;0;100;1;100;3
+127447;12.10.23;BF1551;Ornaments;Male;19;Las Vegas;No;15;0;15;1;15;5
+136943;12.10.23;BF1548;Clothing;Male;23;Las Vegas;No;65;0;65;1;65;4
+160191;12.19.23;BF1552;Ornaments;Male;19;Miami;No;45;0;45;1;45;2
+195268;12.07.23;BF1555;Other;Male;34;Miami;No;23;0;23;1;23;5
